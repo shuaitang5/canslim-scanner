@@ -9150,58 +9150,58 @@
     },
     "2026-12-04": {
       "date": "2026-12-04",
-      "run_id": "2026-12-05_031503",
-      "source_url": "../runs/2026-12-05_031503/",
+      "run_id": "2026-12-06_025434",
+      "source_url": "../runs/2026-12-06_025434/",
       "regime": "CAUTION",
       "full_matches": [
         {
           "rank": 1,
           "ticker": "SN",
-          "score": 0.9115,
+          "score": 0.9106,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 2,
           "ticker": "PLMR",
-          "score": 0.8797,
+          "score": 0.8913,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 3,
+          "ticker": "TRGP",
+          "score": 0.88,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 4,
           "ticker": "GDYN",
-          "score": 0.8787,
+          "score": 0.8789,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
-          "rank": 4,
-          "ticker": "TRGP",
-          "score": 0.8667,
-          "gates": "CANSLIm",
-          "ad": "C"
-        },
-        {
           "rank": 5,
           "ticker": "ATEN",
-          "score": 0.8537,
+          "score": 0.8649,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 6,
-          "ticker": "VIK",
-          "score": 0.827,
+          "ticker": "VIRT",
+          "score": 0.819,
           "gates": "CANSLIm",
-          "ad": "A"
+          "ad": "B"
         },
         {
           "rank": 7,
-          "ticker": "VIRT",
-          "score": 0.8045,
+          "ticker": "VIK",
+          "score": 0.8071,
           "gates": "CANSLIm",
-          "ad": "B"
+          "ad": "A"
         }
       ],
       "full_matches_total": 7
@@ -11188,6 +11188,13 @@
       "industry": "Medical Care Facilities",
       "sector": "Healthcare",
       "blurb": "LifeStance Health Group, Inc., through its subsidiaries, provides outpatient mental health services to children, adolescents, adults, and geriatrics in the United States. The company offers patients a multidisciplinary suite of mental health services, psychiatric evaluations and treatment, psychological, and neurops\u2026"
+    },
+    "WMT": {
+      "ticker": "WMT",
+      "name": "WMT",
+      "industry": "",
+      "sector": "",
+      "blurb": ""
     }
   }
 }
