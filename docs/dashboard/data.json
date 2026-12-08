@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-07",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -9205,6 +9206,57 @@
         }
       ],
       "full_matches_total": 7
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "run_id": "2026-12-08_072213",
+      "source_url": "../runs/2026-12-08_072213/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "SN",
+          "score": 0.911,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "ATEN",
+          "score": 0.9045,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.8796,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "TRGP",
+          "score": 0.8769,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 5,
+          "ticker": "PLMR",
+          "score": 0.8567,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "VIRT",
+          "score": 0.803,
+          "gates": "CANSLIm",
+          "ad": "B"
+        }
+      ],
+      "full_matches_total": 6
     }
   },
   "companies": {
@@ -11195,6 +11247,20 @@
       "industry": "",
       "sector": "",
       "blurb": ""
+    },
+    "HEI-A": {
+      "ticker": "HEI-A",
+      "name": "HEICO Corporation",
+      "industry": "Aerospace & Defense",
+      "sector": "Industrials",
+      "blurb": "HEICO Corporation provides aerospace, defense, and electronic related products and services in the United States and internationally. Its Flight Support Group segment offers jet engine and aircraft component replacement parts; thermal insulation blankets and parts; renewable/reusable insulation systems; and specialt\u2026"
+    },
+    "XHR": {
+      "ticker": "XHR",
+      "name": "Xenia Hotels & Resorts, Inc.",
+      "industry": "REIT - Hotel & Motel",
+      "sector": "Real Estate",
+      "blurb": "Xenia Hotels & Resorts, Inc. is a self-advised and self-administered REIT that invests in uniquely positioned luxury and upper upscale hotels and resorts with a focus on the top 25 lodging markets as well as key leisure destinations in the United States."
     }
   }
 }
