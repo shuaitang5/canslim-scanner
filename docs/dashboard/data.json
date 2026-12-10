@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-09",
     "2026-12-08",
     "2026-12-07",
     "2026-12-04",
@@ -9316,6 +9317,50 @@
         }
       ],
       "full_matches_total": 7
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "run_id": "2026-12-10_100614",
+      "source_url": "../runs/2026-12-10_100614/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "TRGP",
+          "score": 0.882,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 2,
+          "ticker": "SN",
+          "score": 0.8794,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "ATEN",
+          "score": 0.8741,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "GDYN",
+          "score": 0.8616,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "PLMR",
+          "score": 0.8538,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ],
+      "full_matches_total": 5
     }
   },
   "companies": {
@@ -11334,6 +11379,13 @@
       "industry": "Financial Data & Stock Exchanges",
       "sector": "Financial Services",
       "blurb": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East."
+    },
+    "PD": {
+      "ticker": "PD",
+      "name": "PagerDuty, Inc.",
+      "industry": "Software - Application",
+      "sector": "Technology",
+      "blurb": "PagerDuty, Inc. engages in the operation of a digital operations management platform in the United States and internationally."
     }
   }
 }
