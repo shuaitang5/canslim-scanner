@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-10",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -9361,6 +9362,71 @@
         }
       ],
       "full_matches_total": 5
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "run_id": "2026-12-11_111709",
+      "source_url": "../runs/2026-12-11_111709/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "TRGP",
+          "score": 0.8767,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 2,
+          "ticker": "GDYN",
+          "score": 0.876,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "SN",
+          "score": 0.8742,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "ATEN",
+          "score": 0.8651,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "AER",
+          "score": 0.8451,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "PLMR",
+          "score": 0.8393,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 7,
+          "ticker": "ATI",
+          "score": 0.8259,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 8,
+          "ticker": "VIRT",
+          "score": 0.8119,
+          "gates": "CANSLIm",
+          "ad": "B"
+        }
+      ],
+      "full_matches_total": 8
     }
   },
   "companies": {
@@ -11386,6 +11452,20 @@
       "industry": "Software - Application",
       "sector": "Technology",
       "blurb": "PagerDuty, Inc. engages in the operation of a digital operations management platform in the United States and internationally."
+    },
+    "MCK": {
+      "ticker": "MCK",
+      "name": "McKesson Corporation",
+      "industry": "Medical Distribution",
+      "sector": "Healthcare",
+      "blurb": "McKesson Corporation provides healthcare services in the United States and internationally. It operates through four segments: North American Pharmaceutical, Oncology & Multispecialty, Prescription Technology Solutions, and Medical-Surgical Solutions."
+    },
+    "MSEX": {
+      "ticker": "MSEX",
+      "name": "Middlesex Water Company",
+      "industry": "Utilities - Regulated Water",
+      "sector": "Utilities",
+      "blurb": "Middlesex Water Company owns and operates regulated water utility and wastewater systems in the United States. It operates in two segments, Regulated and Non-Regulated."
     }
   }
 }
