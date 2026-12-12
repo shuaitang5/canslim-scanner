@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -9427,6 +9428,85 @@
         }
       ],
       "full_matches_total": 8
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "run_id": "2026-12-12_113920",
+      "source_url": "../runs/2026-12-12_113920/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.8789,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "AER",
+          "score": 0.8715,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.8654,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "SN",
+          "score": 0.8616,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "TRGP",
+          "score": 0.8406,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 6,
+          "ticker": "ATI",
+          "score": 0.8324,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
+          "ticker": "PLMR",
+          "score": 0.82,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 8,
+          "ticker": "VIRT",
+          "score": 0.819,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 9,
+          "ticker": "PD",
+          "score": 0.8125,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 10,
+          "ticker": "VSTS",
+          "score": 0.7432,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ],
+      "full_matches_total": 10
     }
   },
   "companies": {
@@ -11466,6 +11546,20 @@
       "industry": "Utilities - Regulated Water",
       "sector": "Utilities",
       "blurb": "Middlesex Water Company owns and operates regulated water utility and wastewater systems in the United States. It operates in two segments, Regulated and Non-Regulated."
+    },
+    "RHP": {
+      "ticker": "RHP",
+      "name": "Ryman Hospitality Properties, Inc.",
+      "industry": "REIT - Hotel & Motel",
+      "sector": "Real Estate",
+      "blurb": "Ryman Hospitality Properties, Inc. is a leading lodging and hospitality real estate investment trust that specializes in group-oriented, upscale convention center resorts and entertainment experiences."
+    },
+    "VSTS": {
+      "ticker": "VSTS",
+      "name": "Vestis Corporation",
+      "industry": "Rental & Leasing Services",
+      "sector": "Industrials",
+      "blurb": "Vestis Corporation provides uniform rentals and workplace supplies in the United States and Canada. Its products include uniform options, such as shirts, pants, outerwear, gowns, scrubs, visibility garments, particulate-free garments, and flame-resistant garments, as well as shoes and accessories; and workplace supp\u2026"
     }
   }
 }
