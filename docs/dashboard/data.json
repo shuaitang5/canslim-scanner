@@ -9511,47 +9511,61 @@
     },
     "2026-12-15": {
       "date": "2026-12-15",
-      "run_id": "2026-12-16_094057",
-      "source_url": "../runs/2026-12-16_094057/",
+      "run_id": "2026-12-17_020034",
+      "source_url": "../runs/2026-12-17_020034/",
       "regime": "CAUTION",
       "full_matches": [
         {
           "rank": 1,
           "ticker": "ATEN",
-          "score": 0.8719,
+          "score": 0.8757,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 2,
-          "ticker": "ATI",
-          "score": 0.845,
-          "gates": "CANSLIm",
-          "ad": "C"
-        },
-        {
-          "rank": 3,
           "ticker": "GDYN",
-          "score": 0.8396,
+          "score": 0.8385,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
+          "rank": 3,
+          "ticker": "IRDM",
+          "score": 0.8309,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
           "rank": 4,
           "ticker": "PLMR",
-          "score": 0.8282,
+          "score": 0.829,
           "gates": "CANSLIm",
           "ad": "A"
         },
         {
           "rank": 5,
+          "ticker": "ATI",
+          "score": 0.8288,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 6,
+          "ticker": "PD",
+          "score": 0.8185,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
           "ticker": "VSTS",
-          "score": 0.7392,
+          "score": 0.7321,
           "gates": "CANSLIm",
           "ad": "A"
         }
       ],
-      "full_matches_total": 5
+      "full_matches_total": 7
     }
   },
   "companies": {
@@ -11605,6 +11619,27 @@
       "industry": "Rental & Leasing Services",
       "sector": "Industrials",
       "blurb": "Vestis Corporation provides uniform rentals and workplace supplies in the United States and Canada. Its products include uniform options, such as shirts, pants, outerwear, gowns, scrubs, visibility garments, particulate-free garments, and flame-resistant garments, as well as shoes and accessories; and workplace supp\u2026"
+    },
+    "AWR": {
+      "ticker": "AWR",
+      "name": "American States Water Company",
+      "industry": "Utilities - Regulated Water",
+      "sector": "Utilities",
+      "blurb": "American States Water Company, through its subsidiaries, engages in the provision of water and electric services to residential, commercial, industrial, and other customers in the United States."
+    },
+    "CASY": {
+      "ticker": "CASY",
+      "name": "Casey's General Stores, Inc.",
+      "industry": "Specialty Retail",
+      "sector": "Consumer Cyclical",
+      "blurb": "Casey's General Stores, Inc., together with its subsidiaries, operates convenience stores under the Casey's and Casey's General Store names in the United States. Its stores offer pizza, donuts, hot breakfast items, and sandwiches; and beverages, tobacco and nicotine products."
+    },
+    "IRDM": {
+      "ticker": "IRDM",
+      "name": "Iridium Communications Inc.",
+      "industry": "Telecom Services",
+      "sector": "Communication Services",
+      "blurb": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses, the United States and foreign governments, non-governmental organizations, and consumers in the United States, Canada, and internationally."
     }
   }
 }
