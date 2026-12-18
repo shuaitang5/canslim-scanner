@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-11",
     "2026-12-10",
@@ -9566,6 +9567,71 @@
         }
       ],
       "full_matches_total": 7
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "run_id": "2026-12-18_010737",
+      "source_url": "../runs/2026-12-18_010737/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.903,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "AER",
+          "score": 0.8421,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "IRDM",
+          "score": 0.836,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "ATI",
+          "score": 0.8291,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 5,
+          "ticker": "GDYN",
+          "score": 0.8251,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "PLMR",
+          "score": 0.8197,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 7,
+          "ticker": "PD",
+          "score": 0.8086,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 8,
+          "ticker": "VSTS",
+          "score": 0.7303,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ],
+      "full_matches_total": 8
     }
   },
   "companies": {
@@ -11640,6 +11706,13 @@
       "industry": "Telecom Services",
       "sector": "Communication Services",
       "blurb": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses, the United States and foreign governments, non-governmental organizations, and consumers in the United States, Canada, and internationally."
+    },
+    "WOR": {
+      "ticker": "WOR",
+      "name": "WOR",
+      "industry": "",
+      "sector": "",
+      "blurb": ""
     }
   }
 }
