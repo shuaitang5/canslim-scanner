@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-18",
     "2026-12-16",
     "2026-12-15",
     "2026-12-11",
@@ -9632,6 +9633,71 @@
         }
       ],
       "full_matches_total": 8
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "run_id": "2026-12-19_005908",
+      "source_url": "../runs/2026-12-19_005908/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.9117,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "ATI",
+          "score": 0.8505,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 3,
+          "ticker": "IDT",
+          "score": 0.8504,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 4,
+          "ticker": "GDYN",
+          "score": 0.8435,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "PLMR",
+          "score": 0.8323,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "PD",
+          "score": 0.7923,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
+          "ticker": "VIRT",
+          "score": 0.7868,
+          "gates": "CAnSLIm",
+          "ad": "D"
+        },
+        {
+          "rank": 8,
+          "ticker": "VSTS",
+          "score": 0.7394,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ],
+      "full_matches_total": 8
     }
   },
   "companies": {
@@ -11709,10 +11775,17 @@
     },
     "WOR": {
       "ticker": "WOR",
-      "name": "WOR",
-      "industry": "",
-      "sector": "",
-      "blurb": ""
+      "name": "Worthington Enterprises, Inc.",
+      "industry": "Metal Fabrication",
+      "sector": "Industrials",
+      "blurb": "Worthington Enterprises, Inc. operates as an industrial manufacturing company."
+    },
+    "COR": {
+      "ticker": "COR",
+      "name": "Cencora, Inc.",
+      "industry": "Medical Distribution",
+      "sector": "Healthcare",
+      "blurb": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally."
     }
   }
 }
