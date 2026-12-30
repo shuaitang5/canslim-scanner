@@ -1,6 +1,7 @@
 {
-  "generated": "2026-12-27T01:12:56.807173+00:00",
+  "generated": "2026-12-30T02:29:55.915253+00:00",
   "dates": [
+    "2026-12-28",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -144,6 +145,16 @@
   ],
   "tickers": {
     "ATEN": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "full_match",
+        "score": 0.9941,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 47.72,
+        "dist": 0.0298
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -615,149 +626,17 @@
         "dist": null
       }
     ],
-    "IDT": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "full_match",
-        "score": 0.9211,
-        "gates": "CANSLIM",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.036
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "full_match",
-        "score": 0.8368,
-        "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.0441
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "full_match",
-        "score": 0.843,
-        "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.0407
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "full_match",
-        "score": 0.8464,
-        "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.031
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "full_match",
-        "score": 0.8496,
-        "gates": "CANSLIm",
-        "ad": "A",
-        "pivot": 81.67,
-        "dist": 0.0244
-      },
-      {
-        "date": "2026-12-16",
-        "run_id": "2026-12-18_010737",
-        "bucket": "watchlist",
-        "score": 0.827,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.0514
-      },
-      {
-        "date": "2026-12-15",
-        "run_id": "2026-12-17_020034",
-        "bucket": "watchlist",
-        "score": 0.8065,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.0549
-      },
-      {
-        "date": "2026-12-11",
-        "run_id": "2026-12-14_094707",
-        "bucket": "buyable",
-        "score": 0.8012,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 81.67,
-        "dist": 0.0256
-      },
-      {
-        "date": "2026-10-15",
-        "run_id": "2026-10-17_000510",
-        "bucket": "basing",
-        "score": 0.8688,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-13",
-        "run_id": "2026-10-15_001246",
-        "bucket": "basing",
-        "score": 0.8701,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-12",
-        "run_id": "2026-10-14_004549",
-        "bucket": "basing",
-        "score": 0.8653,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-09",
-        "run_id": "2026-10-12_005227",
-        "bucket": "basing",
-        "score": 0.8694,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-06",
-        "run_id": "2026-10-08_012754",
-        "bucket": "basing",
-        "score": 0.8697,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-02",
-        "run_id": "2026-10-05_002039",
-        "bucket": "basing",
-        "score": 0.8602,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      }
-    ],
     "GDYN": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "full_match",
+        "score": 0.9159,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 16.1,
+        "dist": 0.041
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -979,179 +858,189 @@
         "dist": 0.0864
       }
     ],
-    "VIRT": [
+    "YOU": [
       {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
         "bucket": "full_match",
-        "score": 0.8809,
-        "gates": "CAnSLIM",
-        "ad": "D",
-        "pivot": null,
-        "dist": null
+        "score": 0.9121,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 58.81,
+        "dist": 0.0117
       },
       {
         "date": "2026-12-23",
         "run_id": "2026-12-25_020056",
         "bucket": "full_match",
-        "score": 0.7903,
+        "score": 0.7773,
         "gates": "CAnSLIm",
-        "ad": "D",
-        "pivot": null,
-        "dist": null
+        "ad": "A",
+        "pivot": 58.81,
+        "dist": 0.0996
       },
       {
         "date": "2026-12-22",
         "run_id": "2026-12-24_020622",
         "bucket": "full_match",
-        "score": 0.7933,
-        "gates": "CAnSLIm",
-        "ad": "D",
-        "pivot": null,
-        "dist": null
+        "score": 0.814,
+        "gates": "CANSLIm",
+        "ad": "A",
+        "pivot": 58.81,
+        "dist": 0.043
       },
       {
         "date": "2026-12-21",
         "run_id": "2026-12-23_015427",
         "bucket": "full_match",
-        "score": 0.7947,
-        "gates": "CAnSLIm",
-        "ad": "D",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-12-11",
-        "run_id": "2026-12-14_094707",
-        "bucket": "full_match",
-        "score": 0.819,
+        "score": 0.8212,
         "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 62.75,
-        "dist": 0.0602
+        "ad": "A",
+        "pivot": 58.81,
+        "dist": 0.0284
       },
       {
-        "date": "2026-12-10",
-        "run_id": "2026-12-11_111709",
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
         "bucket": "full_match",
-        "score": 0.8119,
+        "score": 0.7925,
         "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 62.75,
-        "dist": 0.058
-      },
-      {
-        "date": "2026-12-09",
-        "run_id": "2026-12-10_100614",
-        "bucket": "buyable",
-        "score": 0.831,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 62.75,
-        "dist": 0.0025
-      },
-      {
-        "date": "2026-12-08",
-        "run_id": "2026-12-09_061802",
-        "bucket": "full_match",
-        "score": 0.8118,
-        "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 62.74,
-        "dist": 0.0445
-      },
-      {
-        "date": "2026-12-07",
-        "run_id": "2026-12-08_072213",
-        "bucket": "full_match",
-        "score": 0.803,
-        "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 62.74,
-        "dist": 0.0547
+        "ad": "A",
+        "pivot": 58.81,
+        "dist": 0.067
       },
       {
         "date": "2026-12-04",
         "run_id": "2026-12-07_025755",
-        "bucket": "full_match",
-        "score": 0.819,
-        "gates": "CANSLIm",
-        "ad": "B",
-        "pivot": 62.74,
-        "dist": 0.0281
-      },
-      {
-        "date": "2026-12-03",
-        "run_id": "2026-12-04_105325",
-        "bucket": "full_match",
-        "score": 0.8879,
-        "gates": "CANSLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-07-02",
-        "run_id": "2026-07-05_225422",
-        "bucket": "full_match",
-        "score": 0.9378,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-07-01",
-        "run_id": "2026-07-01_230435",
-        "bucket": "full_match",
-        "score": 0.9381,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-06-26",
-        "run_id": "2026-06-28_225621",
         "bucket": "basing",
-        "score": 0.9427,
-        "gates": "CANSlIM",
+        "score": 0.7721,
+        "gates": "CANsLIm",
         "ad": "A",
         "pivot": null,
         "dist": null
       },
       {
-        "date": "2026-06-25",
-        "run_id": "2026-06-25_230948",
+        "date": "2026-11-17",
+        "run_id": "2026-11-18_031536",
         "bucket": "full_match",
-        "score": 0.932,
+        "score": 0.8854,
         "gates": "CANSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
       },
       {
-        "date": "2026-06-24",
-        "run_id": "2026-06-24_225958",
+        "date": "2026-11-16",
+        "run_id": "2026-11-17_041615",
         "bucket": "full_match",
-        "score": 0.951,
+        "score": 0.8983,
         "gates": "CANSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
       },
       {
-        "date": "2026-06-23",
-        "run_id": "2026-06-23_230124",
+        "date": "2026-11-13",
+        "run_id": "2026-11-16_013024",
         "bucket": "full_match",
-        "score": 0.96,
+        "score": 0.9071,
         "gates": "CANSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
+      },
+      {
+        "date": "2026-11-11",
+        "run_id": "2026-11-13_021814",
+        "bucket": "full_match",
+        "score": 0.8827,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-10",
+        "run_id": "2026-11-11_013739",
+        "bucket": "full_match",
+        "score": 0.8823,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-09",
+        "run_id": "2026-11-10_035438",
+        "bucket": "full_match",
+        "score": 0.8827,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-06",
+        "run_id": "2026-11-09_011957",
+        "bucket": "full_match",
+        "score": 0.8951,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-05",
+        "run_id": "2026-11-07_012906",
+        "bucket": "full_match",
+        "score": 0.901,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-06-11",
+        "run_id": "2026-06-11_165916",
+        "bucket": "full_match",
+        "score": 0.81,
+        "gates": "CAnSLIM",
+        "ad": "C",
+        "pivot": 62.83,
+        "dist": 0.173
+      },
+      {
+        "date": "2026-06-06",
+        "run_id": "2026-06-06_061922",
+        "bucket": "full_match",
+        "score": 0.83,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": 62.83,
+        "dist": 0.132
+      },
+      {
+        "date": "2026-05-27",
+        "run_id": "2026-05-27_232939",
+        "bucket": "full_match",
+        "score": 0.85,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": 62.83,
+        "dist": 0.1
       }
     ],
     "AVAH": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "full_match",
+        "score": 0.8567,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": 13.1,
+        "dist": -0.0153
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -1685,6 +1574,16 @@
     ],
     "VSTS": [
       {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "full_match",
+        "score": 0.8115,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 16.94,
+        "dist": 0.0183
+      },
+      {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
         "bucket": "full_match",
@@ -1765,309 +1664,17 @@
         "dist": 0.0248
       }
     ],
-    "PGNY": [
+    "CHEF": [
       {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
         "bucket": "buyable",
-        "score": 0.9877,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": 38.99,
-        "dist": 0.0167
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "buyable",
-        "score": 0.8969,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": 38.99,
-        "dist": 0.0292
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "buyable",
-        "score": 0.8991,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": 38.99,
-        "dist": 0.0208
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "buyable",
-        "score": 0.901,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": 38.5,
+        "score": 0.9581,
+        "gates": "caNSLIM",
+        "ad": "B",
+        "pivot": 118.59,
         "dist": 0.0047
       },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "buyable",
-        "score": 0.9001,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": 38.5,
-        "dist": 0.0353
-      },
-      {
-        "date": "2026-12-16",
-        "run_id": "2026-12-18_010737",
-        "bucket": "watchlist",
-        "score": 0.7639,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 29.35,
-        "dist": -0.198
-      },
-      {
-        "date": "2026-12-11",
-        "run_id": "2026-12-14_094707",
-        "bucket": "watchlist",
-        "score": 0.8775,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": 38.5,
-        "dist": 0.0543
-      },
-      {
-        "date": "2026-12-10",
-        "run_id": "2026-12-11_111709",
-        "bucket": "buyable",
-        "score": 0.8344,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 38.5,
-        "dist": 0.0397
-      },
-      {
-        "date": "2026-12-09",
-        "run_id": "2026-12-10_100614",
-        "bucket": "buyable",
-        "score": 0.8696,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 38.5,
-        "dist": 0.0294
-      },
-      {
-        "date": "2026-12-08",
-        "run_id": "2026-12-09_061802",
-        "bucket": "buyable",
-        "score": 0.8236,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 38.5,
-        "dist": 0.027
-      },
-      {
-        "date": "2026-12-07",
-        "run_id": "2026-12-08_072213",
-        "bucket": "basing",
-        "score": 0.8567,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-12-04",
-        "run_id": "2026-12-07_025755",
-        "bucket": "buyable",
-        "score": 0.8677,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 38.18,
-        "dist": 0.0068
-      },
-      {
-        "date": "2026-12-03",
-        "run_id": "2026-12-04_105325",
-        "bucket": "buyable",
-        "score": 0.9259,
-        "gates": "CaNsLIM",
-        "ad": "A",
-        "pivot": 37.31,
-        "dist": 0.0142
-      },
-      {
-        "date": "2026-12-02",
-        "run_id": "2026-12-02_170841",
-        "bucket": "buyable",
-        "score": 0.8797,
-        "gates": "CaNsLIM",
-        "ad": "A",
-        "pivot": 37.31,
-        "dist": 0.0328
-      },
-      {
-        "date": "2026-11-25",
-        "run_id": "2026-11-27_035343",
-        "bucket": "buyable",
-        "score": 0.7717,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 36.37,
-        "dist": 0.0027
-      },
-      {
-        "date": "2026-11-23",
-        "run_id": "2026-11-24_054157",
-        "bucket": "buyable",
-        "score": 0.7979,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": 36.28,
-        "dist": 0.0207
-      },
-      {
-        "date": "2026-11-20",
-        "run_id": "2026-11-23_020610",
-        "bucket": "basing",
-        "score": 0.8553,
-        "gates": "CaNsLIm",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-19",
-        "run_id": "2026-11-20_024639",
-        "bucket": "basing",
-        "score": 0.8877,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-18",
-        "run_id": "2026-11-19_025412",
-        "bucket": "basing",
-        "score": 0.8879,
-        "gates": "CaNSLIm",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-17",
-        "run_id": "2026-11-18_031536",
-        "bucket": "basing",
-        "score": 0.9729,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-16",
-        "run_id": "2026-11-17_041615",
-        "bucket": "basing",
-        "score": 0.9872,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-13",
-        "run_id": "2026-11-16_013024",
-        "bucket": "basing",
-        "score": 0.9759,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-11",
-        "run_id": "2026-11-13_021814",
-        "bucket": "basing",
-        "score": 0.9836,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-10",
-        "run_id": "2026-11-11_013739",
-        "bucket": "basing",
-        "score": 0.9853,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-09",
-        "run_id": "2026-11-10_035438",
-        "bucket": "basing",
-        "score": 0.9849,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-06",
-        "run_id": "2026-11-09_011957",
-        "bucket": "basing",
-        "score": 0.9646,
-        "gates": "CaNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-05",
-        "run_id": "2026-08-05_225031",
-        "bucket": "buyable",
-        "score": 0.9316,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": 31.47,
-        "dist": 0.0032
-      },
-      {
-        "date": "2026-08-04",
-        "run_id": "2026-08-04_225358",
-        "bucket": "buyable",
-        "score": 0.9332,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": 31.58,
-        "dist": 0.0032
-      },
-      {
-        "date": "2026-06-06",
-        "run_id": "2026-06-06_061922",
-        "bucket": "buyable",
-        "score": 0.91,
-        "gates": "CaNSLIM",
-        "ad": "A",
-        "pivot": 26.53,
-        "dist": 0.025
-      },
-      {
-        "date": "2026-05-27",
-        "run_id": "2026-05-27_232939",
-        "bucket": "basing",
-        "score": 0.86,
-        "gates": "CaNSlIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      }
-    ],
-    "CHEF": [
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -2589,153 +2196,193 @@
         "dist": null
       }
     ],
-    "AER": [
+    "PGNY": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.9524,
+        "gates": "CaNsLIM",
+        "ad": "A",
+        "pivot": 38.99,
+        "dist": 0.0172
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
         "bucket": "buyable",
-        "score": 0.9435,
-        "gates": "CANSlIM",
+        "score": 0.9877,
+        "gates": "CaNSLIM",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0351
+        "pivot": 38.99,
+        "dist": 0.0167
       },
       {
         "date": "2026-12-23",
         "run_id": "2026-12-25_020056",
         "bucket": "buyable",
-        "score": 0.8498,
-        "gates": "CANSlIm",
+        "score": 0.8969,
+        "gates": "CaNSLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0455
+        "pivot": 38.99,
+        "dist": 0.0292
       },
       {
         "date": "2026-12-22",
         "run_id": "2026-12-24_020622",
         "bucket": "buyable",
-        "score": 0.8354,
-        "gates": "CANSlIm",
+        "score": 0.8991,
+        "gates": "CaNSLIm",
         "ad": "A",
-        "pivot": 172.77,
-        "dist": 0.0006
+        "pivot": 38.99,
+        "dist": 0.0208
       },
       {
         "date": "2026-12-21",
         "run_id": "2026-12-23_015427",
         "bucket": "buyable",
-        "score": 0.8348,
-        "gates": "CANSlIm",
+        "score": 0.901,
+        "gates": "CaNSLIm",
         "ad": "A",
-        "pivot": 172.14,
-        "dist": 0.0006
+        "pivot": 38.5,
+        "dist": 0.0047
       },
       {
         "date": "2026-12-18",
         "run_id": "2026-12-21_005209",
-        "bucket": "watchlist",
-        "score": 0.8307,
-        "gates": "CANSlIm",
+        "bucket": "buyable",
+        "score": 0.9001,
+        "gates": "CaNSLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0717
+        "pivot": 38.5,
+        "dist": 0.0353
       },
       {
         "date": "2026-12-16",
         "run_id": "2026-12-18_010737",
-        "bucket": "full_match",
-        "score": 0.8421,
-        "gates": "CANSLIm",
-        "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.077
-      },
-      {
-        "date": "2026-12-15",
-        "run_id": "2026-12-17_020034",
         "bucket": "watchlist",
-        "score": 0.8251,
-        "gates": "CANSlIm",
+        "score": 0.7639,
+        "gates": "CaNsLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0879
+        "pivot": 29.35,
+        "dist": -0.198
       },
       {
         "date": "2026-12-11",
         "run_id": "2026-12-14_094707",
-        "bucket": "full_match",
-        "score": 0.8715,
-        "gates": "CANSLIm",
+        "bucket": "watchlist",
+        "score": 0.8775,
+        "gates": "CaNSLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0626
+        "pivot": 38.5,
+        "dist": 0.0543
       },
       {
         "date": "2026-12-10",
         "run_id": "2026-12-11_111709",
-        "bucket": "full_match",
-        "score": 0.8451,
-        "gates": "CANSLIm",
+        "bucket": "buyable",
+        "score": 0.8344,
+        "gates": "CaNsLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0752
+        "pivot": 38.5,
+        "dist": 0.0397
       },
       {
         "date": "2026-12-09",
         "run_id": "2026-12-10_100614",
         "bucket": "buyable",
-        "score": 0.8716,
-        "gates": "CANsLIm",
+        "score": 0.8696,
+        "gates": "CaNsLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0315
+        "pivot": 38.5,
+        "dist": 0.0294
       },
       {
         "date": "2026-12-08",
         "run_id": "2026-12-09_061802",
         "bucket": "buyable",
-        "score": 0.8502,
-        "gates": "CANsLIm",
+        "score": 0.8236,
+        "gates": "CaNsLIm",
         "ad": "A",
-        "pivot": 183.32,
-        "dist": 0.0393
+        "pivot": 38.5,
+        "dist": 0.027
       },
       {
         "date": "2026-12-07",
         "run_id": "2026-12-08_072213",
-        "bucket": "watchlist",
-        "score": 0.8241,
-        "gates": "CANsLIm",
+        "bucket": "basing",
+        "score": 0.8567,
+        "gates": "CaNsLIm",
         "ad": "A",
-        "pivot": 150.02,
-        "dist": -0.1821
+        "pivot": null,
+        "dist": null
       },
       {
         "date": "2026-12-04",
         "run_id": "2026-12-07_025755",
-        "bucket": "watchlist",
-        "score": 0.7878,
-        "gates": "CANsLIm",
+        "bucket": "buyable",
+        "score": 0.8677,
+        "gates": "CaNsLIm",
         "ad": "A",
-        "pivot": 150.02,
-        "dist": -0.1798
+        "pivot": 38.18,
+        "dist": 0.0068
       },
       {
         "date": "2026-12-03",
         "run_id": "2026-12-04_105325",
-        "bucket": "watchlist",
-        "score": 0.8617,
-        "gates": "CANsLIM",
+        "bucket": "buyable",
+        "score": 0.9259,
+        "gates": "CaNsLIM",
         "ad": "A",
-        "pivot": 158.91,
-        "dist": -0.1177
+        "pivot": 37.31,
+        "dist": 0.0142
+      },
+      {
+        "date": "2026-12-02",
+        "run_id": "2026-12-02_170841",
+        "bucket": "buyable",
+        "score": 0.8797,
+        "gates": "CaNsLIM",
+        "ad": "A",
+        "pivot": 37.31,
+        "dist": 0.0328
+      },
+      {
+        "date": "2026-11-25",
+        "run_id": "2026-11-27_035343",
+        "bucket": "buyable",
+        "score": 0.7717,
+        "gates": "CaNsLIm",
+        "ad": "A",
+        "pivot": 36.37,
+        "dist": 0.0027
+      },
+      {
+        "date": "2026-11-23",
+        "run_id": "2026-11-24_054157",
+        "bucket": "buyable",
+        "score": 0.7979,
+        "gates": "CaNsLIm",
+        "ad": "A",
+        "pivot": 36.28,
+        "dist": 0.0207
+      },
+      {
+        "date": "2026-11-20",
+        "run_id": "2026-11-23_020610",
+        "bucket": "basing",
+        "score": 0.8553,
+        "gates": "CaNsLIm",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
       },
       {
         "date": "2026-11-19",
         "run_id": "2026-11-20_024639",
         "bucket": "basing",
-        "score": 0.7965,
-        "gates": "CANslIm",
+        "score": 0.8877,
+        "gates": "CaNSLIm",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2743,9 +2390,9 @@
       {
         "date": "2026-11-18",
         "run_id": "2026-11-19_025412",
-        "bucket": "full_match",
-        "score": 0.8574,
-        "gates": "CANSLIm",
+        "bucket": "basing",
+        "score": 0.8879,
+        "gates": "CaNSLIm",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2753,9 +2400,9 @@
       {
         "date": "2026-11-17",
         "run_id": "2026-11-18_031536",
-        "bucket": "full_match",
-        "score": 0.9318,
-        "gates": "CANSLIM",
+        "bucket": "basing",
+        "score": 0.9729,
+        "gates": "CaNSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2764,8 +2411,8 @@
         "date": "2026-11-16",
         "run_id": "2026-11-17_041615",
         "bucket": "basing",
-        "score": 0.9368,
-        "gates": "CANSlIM",
+        "score": 0.9872,
+        "gates": "CaNSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2774,8 +2421,8 @@
         "date": "2026-11-13",
         "run_id": "2026-11-16_013024",
         "bucket": "basing",
-        "score": 0.9413,
-        "gates": "CANSlIM",
+        "score": 0.9759,
+        "gates": "CaNSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2784,8 +2431,8 @@
         "date": "2026-11-11",
         "run_id": "2026-11-13_021814",
         "bucket": "basing",
-        "score": 0.9406,
-        "gates": "CANSlIM",
+        "score": 0.9836,
+        "gates": "CaNSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2794,8 +2441,8 @@
         "date": "2026-11-10",
         "run_id": "2026-11-11_013739",
         "bucket": "basing",
-        "score": 0.9454,
-        "gates": "CANSlIM",
+        "score": 0.9853,
+        "gates": "CaNSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2804,8 +2451,8 @@
         "date": "2026-11-09",
         "run_id": "2026-11-10_035438",
         "bucket": "basing",
-        "score": 0.946,
-        "gates": "CANSlIM",
+        "score": 0.9849,
+        "gates": "CaNSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -2814,518 +2461,64 @@
         "date": "2026-11-06",
         "run_id": "2026-11-09_011957",
         "bucket": "basing",
-        "score": 0.9421,
-        "gates": "CANSlIM",
+        "score": 0.9646,
+        "gates": "CaNsLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
       },
       {
-        "date": "2026-11-05",
-        "run_id": "2026-11-07_012906",
-        "bucket": "basing",
-        "score": 0.9438,
-        "gates": "CANSlIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-04",
-        "run_id": "2026-11-06_015703",
+        "date": "2026-08-05",
+        "run_id": "2026-08-05_225031",
         "bucket": "buyable",
-        "score": 0.9279,
-        "gates": "CANSlIM",
-        "ad": "B",
-        "pivot": 166.07,
-        "dist": 0.0021
-      },
-      {
-        "date": "2026-11-03",
-        "run_id": "2026-11-05_015528",
-        "bucket": "basing",
-        "score": 0.9055,
-        "gates": "CANSlIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-02",
-        "run_id": "2026-11-04_014641",
-        "bucket": "basing",
-        "score": 0.912,
-        "gates": "CANSlIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-30",
-        "run_id": "2026-11-02_010918",
-        "bucket": "buyable",
-        "score": 0.8956,
-        "gates": "CANslIM",
-        "ad": "B",
-        "pivot": 160.09,
-        "dist": 0.0098
-      }
-    ],
-    "CBOE": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "buyable",
-        "score": 0.9114,
-        "gates": "cANSLIM",
+        "score": 0.9316,
+        "gates": "CaNSLIM",
         "ad": "A",
-        "pivot": 374.57,
+        "pivot": 31.47,
         "dist": 0.0032
       },
       {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
+        "date": "2026-08-04",
+        "run_id": "2026-08-04_225358",
         "bucket": "buyable",
-        "score": 0.8263,
-        "gates": "cANSLIm",
-        "ad": "A",
-        "pivot": 374.57,
-        "dist": 0.0039
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "buyable",
-        "score": 0.8232,
-        "gates": "cANSLIm",
-        "ad": "A",
-        "pivot": 374.57,
-        "dist": 0.0069
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "buyable",
-        "score": 0.8382,
-        "gates": "cANSLIm",
-        "ad": "A",
-        "pivot": 374.57,
-        "dist": 0.0104
-      },
-      {
-        "date": "2026-12-15",
-        "run_id": "2026-12-17_020034",
-        "bucket": "buyable",
-        "score": 0.8311,
-        "gates": "cANSLIm",
-        "ad": "A",
-        "pivot": 374.57,
-        "dist": 0.0022
-      },
-      {
-        "date": "2026-11-16",
-        "run_id": "2026-11-17_041615",
-        "bucket": "basing",
-        "score": 0.8979,
-        "gates": "cANsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-11",
-        "run_id": "2026-11-13_021814",
-        "bucket": "basing",
-        "score": 0.9552,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-10",
-        "run_id": "2026-11-11_013739",
-        "bucket": "basing",
-        "score": 0.9494,
-        "gates": "cANsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-06",
-        "run_id": "2026-11-09_011957",
-        "bucket": "basing",
-        "score": 0.934,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-05",
-        "run_id": "2026-11-07_012906",
-        "bucket": "buyable",
-        "score": 0.9379,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": 356.08,
-        "dist": 0.0085
-      },
-      {
-        "date": "2026-11-04",
-        "run_id": "2026-11-06_015703",
-        "bucket": "buyable",
-        "score": 0.9144,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": 351.68,
-        "dist": 0.0184
-      },
-      {
-        "date": "2026-11-03",
-        "run_id": "2026-11-05_015528",
-        "bucket": "basing",
-        "score": 0.9131,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-02",
-        "run_id": "2026-11-04_014641",
-        "bucket": "basing",
-        "score": 0.9252,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-30",
-        "run_id": "2026-11-02_010918",
-        "bucket": "buyable",
-        "score": 0.8941,
-        "gates": "cANsLIM",
-        "ad": "A",
-        "pivot": 342.96,
-        "dist": 0.0217
-      },
-      {
-        "date": "2026-10-23",
-        "run_id": "2026-10-27_010127",
-        "bucket": "basing",
-        "score": 0.9021,
-        "gates": "cANsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-21",
-        "run_id": "2026-10-23_001648",
-        "bucket": "buyable",
-        "score": 0.8705,
-        "gates": "cANSlIM",
-        "ad": "B",
-        "pivot": 320.1,
-        "dist": 0.004
-      },
-      {
-        "date": "2026-10-20",
-        "run_id": "2026-10-22_002047",
-        "bucket": "buyable",
-        "score": 0.861,
-        "gates": "cANSlIM",
-        "ad": "B",
-        "pivot": 317.84,
-        "dist": 0.0089
-      },
-      {
-        "date": "2026-10-16",
-        "run_id": "2026-10-20_005044",
-        "bucket": "buyable",
-        "score": 0.8603,
-        "gates": "cANslIM",
-        "ad": "B",
-        "pivot": 317.84,
-        "dist": 0.009
-      },
-      {
-        "date": "2026-05-23",
-        "run_id": "2026-05-23_010249",
-        "bucket": "buyable",
-        "score": 0.93,
-        "gates": "cANSlIM",
-        "ad": "A",
-        "pivot": 371.28,
-        "dist": 0.038
-      },
-      {
-        "date": "2026-05-21",
-        "run_id": "2026-05-21_000903",
-        "bucket": "basing",
-        "score": 0.94,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-05-19",
-        "run_id": "2026-05-19_223556",
-        "bucket": "basing",
-        "score": 0.95,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-05-15",
-        "run_id": "2026-05-15_224319",
-        "bucket": "basing",
-        "score": 0.95,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-05-14",
-        "run_id": "2026-05-14_225336",
-        "bucket": "basing",
-        "score": 0.94,
-        "gates": "cANSLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-05-13",
-        "run_id": "2026-05-13_003852",
-        "bucket": "watchlist",
-        "score": 0.96,
-        "gates": "cANSLIM",
-        "ad": "B",
-        "pivot": 279.43,
-        "dist": -0.273
-      },
-      {
-        "date": "2026-05-12",
-        "run_id": "2026-05-12_000058",
-        "bucket": "watchlist",
-        "score": 0.95,
-        "gates": "cANSlIM",
-        "ad": "B",
-        "pivot": 279.43,
-        "dist": -0.254
-      }
-    ],
-    "LTC": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "buyable",
-        "score": 0.9067,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 47.02,
-        "dist": 0.0404
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "watchlist",
-        "score": 0.8242,
-        "gates": "CaNSlIm",
-        "ad": "B",
-        "pivot": 47.02,
-        "dist": 0.0553
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "watchlist",
-        "score": 0.8139,
-        "gates": "CaNSlIm",
-        "ad": "B",
-        "pivot": 47.02,
-        "dist": 0.0564
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "watchlist",
-        "score": 0.8069,
-        "gates": "CaNSlIm",
-        "ad": "B",
-        "pivot": 47.02,
-        "dist": 0.0638
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "watchlist",
-        "score": 0.8008,
-        "gates": "CaNSlIm",
-        "ad": "C",
-        "pivot": 47.02,
-        "dist": 0.0812
-      },
-      {
-        "date": "2026-11-09",
-        "run_id": "2026-11-10_035438",
-        "bucket": "buyable",
-        "score": 0.9153,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 45.08,
-        "dist": 0.0022
-      },
-      {
-        "date": "2026-11-06",
-        "run_id": "2026-11-09_011957",
-        "bucket": "buyable",
-        "score": 0.934,
+        "score": 0.9332,
         "gates": "CaNSLIM",
-        "ad": "B",
-        "pivot": 47.02,
-        "dist": 0.0479
+        "ad": "A",
+        "pivot": 31.58,
+        "dist": 0.0032
       },
       {
-        "date": "2026-11-05",
-        "run_id": "2026-11-07_012906",
+        "date": "2026-06-06",
+        "run_id": "2026-06-06_061922",
         "bucket": "buyable",
-        "score": 0.9534,
+        "score": 0.91,
         "gates": "CaNSLIM",
-        "ad": "B",
-        "pivot": 47.02,
-        "dist": 0.0291
+        "ad": "A",
+        "pivot": 26.53,
+        "dist": 0.025
       },
       {
-        "date": "2026-11-04",
-        "run_id": "2026-11-06_015703",
-        "bucket": "buyable",
-        "score": 0.9335,
+        "date": "2026-05-27",
+        "run_id": "2026-05-27_232939",
+        "bucket": "basing",
+        "score": 0.86,
         "gates": "CaNSlIM",
         "ad": "A",
-        "pivot": 47.02,
-        "dist": 0.0147
-      },
-      {
-        "date": "2026-10-08",
-        "run_id": "2026-10-10_012537",
-        "bucket": "buyable",
-        "score": 0.8702,
-        "gates": "CaNslIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.0378
-      },
-      {
-        "date": "2026-10-02",
-        "run_id": "2026-10-05_002039",
-        "bucket": "buyable",
-        "score": 0.8682,
-        "gates": "CaNslIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.016
-      },
-      {
-        "date": "2026-10-01",
-        "run_id": "2026-10-03_005044",
-        "bucket": "buyable",
-        "score": 0.9019,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.0236
-      },
-      {
-        "date": "2026-09-30",
-        "run_id": "2026-10-02_011320",
-        "bucket": "buyable",
-        "score": 0.9037,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.019
-      },
-      {
-        "date": "2026-09-29",
-        "run_id": "2026-10-01_005639",
-        "bucket": "buyable",
-        "score": 0.9162,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.0137
-      },
-      {
-        "date": "2026-09-28",
-        "run_id": "2026-09-30_005540",
-        "bucket": "buyable",
-        "score": 0.9139,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.014
-      },
-      {
-        "date": "2026-09-25",
-        "run_id": "2026-09-29_012229",
-        "bucket": "buyable",
-        "score": 0.9127,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 43.7,
-        "dist": 0.014
-      },
-      {
-        "date": "2026-09-24",
-        "run_id": "2026-09-26_001734",
-        "bucket": "buyable",
-        "score": 0.9237,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 43.7,
-        "dist": 0.0078
-      },
-      {
-        "date": "2026-09-23",
-        "run_id": "2026-09-25_001107",
-        "bucket": "buyable",
-        "score": 0.9056,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 43.7,
-        "dist": 0.0265
-      },
-      {
-        "date": "2026-09-22",
-        "run_id": "2026-09-24_000820",
-        "bucket": "buyable",
-        "score": 0.9143,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 43.7,
-        "dist": 0.0188
-      },
-      {
-        "date": "2026-09-18",
-        "run_id": "2026-09-22_002549",
-        "bucket": "buyable",
-        "score": 0.9289,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 43.7,
-        "dist": 0.0261
+        "pivot": null,
+        "dist": null
       }
     ],
     "LNG": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.9106,
+        "gates": "cANSLIM",
+        "ad": "B",
+        "pivot": 330.04,
+        "dist": 0.0481
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -3558,6 +2751,16 @@
       }
     ],
     "USFD": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.9097,
+        "gates": "CaNSLIM",
+        "ad": "B",
+        "pivot": 112.67,
+        "dist": 0.0196
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -4029,39 +3232,525 @@
         "dist": -0.0343
       }
     ],
-    "COR": [
+    "LTC": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.9038,
+        "gates": "CaNslIM",
+        "ad": "B",
+        "pivot": 47.02,
+        "dist": 0.0402
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
         "bucket": "buyable",
-        "score": 0.9001,
-        "gates": "cANslIM",
+        "score": 0.9067,
+        "gates": "CaNSlIM",
         "ad": "B",
-        "pivot": 365.61,
-        "dist": 0.0064
+        "pivot": 47.02,
+        "dist": 0.0404
       },
       {
         "date": "2026-12-23",
         "run_id": "2026-12-25_020056",
         "bucket": "watchlist",
-        "score": 0.8228,
-        "gates": "cANSlIm",
+        "score": 0.8242,
+        "gates": "CaNSlIm",
         "ad": "B",
-        "pivot": 338.81,
-        "dist": -0.0652
+        "pivot": 47.02,
+        "dist": 0.0553
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "watchlist",
+        "score": 0.8139,
+        "gates": "CaNSlIm",
+        "ad": "B",
+        "pivot": 47.02,
+        "dist": 0.0564
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "watchlist",
+        "score": 0.8069,
+        "gates": "CaNSlIm",
+        "ad": "B",
+        "pivot": 47.02,
+        "dist": 0.0638
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "watchlist",
+        "score": 0.8008,
+        "gates": "CaNSlIm",
+        "ad": "C",
+        "pivot": 47.02,
+        "dist": 0.0812
+      },
+      {
+        "date": "2026-11-09",
+        "run_id": "2026-11-10_035438",
+        "bucket": "buyable",
+        "score": 0.9153,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 45.08,
+        "dist": 0.0022
+      },
+      {
+        "date": "2026-11-06",
+        "run_id": "2026-11-09_011957",
+        "bucket": "buyable",
+        "score": 0.934,
+        "gates": "CaNSLIM",
+        "ad": "B",
+        "pivot": 47.02,
+        "dist": 0.0479
+      },
+      {
+        "date": "2026-11-05",
+        "run_id": "2026-11-07_012906",
+        "bucket": "buyable",
+        "score": 0.9534,
+        "gates": "CaNSLIM",
+        "ad": "B",
+        "pivot": 47.02,
+        "dist": 0.0291
+      },
+      {
+        "date": "2026-11-04",
+        "run_id": "2026-11-06_015703",
+        "bucket": "buyable",
+        "score": 0.9335,
+        "gates": "CaNSlIM",
+        "ad": "A",
+        "pivot": 47.02,
+        "dist": 0.0147
+      },
+      {
+        "date": "2026-10-08",
+        "run_id": "2026-10-10_012537",
+        "bucket": "buyable",
+        "score": 0.8702,
+        "gates": "CaNslIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.0378
+      },
+      {
+        "date": "2026-10-02",
+        "run_id": "2026-10-05_002039",
+        "bucket": "buyable",
+        "score": 0.8682,
+        "gates": "CaNslIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.016
+      },
+      {
+        "date": "2026-10-01",
+        "run_id": "2026-10-03_005044",
+        "bucket": "buyable",
+        "score": 0.9019,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.0236
+      },
+      {
+        "date": "2026-09-30",
+        "run_id": "2026-10-02_011320",
+        "bucket": "buyable",
+        "score": 0.9037,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.019
+      },
+      {
+        "date": "2026-09-29",
+        "run_id": "2026-10-01_005639",
+        "bucket": "buyable",
+        "score": 0.9162,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.0137
+      },
+      {
+        "date": "2026-09-28",
+        "run_id": "2026-09-30_005540",
+        "bucket": "buyable",
+        "score": 0.9139,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.014
+      },
+      {
+        "date": "2026-09-25",
+        "run_id": "2026-09-29_012229",
+        "bucket": "buyable",
+        "score": 0.9127,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 43.7,
+        "dist": 0.014
+      },
+      {
+        "date": "2026-09-24",
+        "run_id": "2026-09-26_001734",
+        "bucket": "buyable",
+        "score": 0.9237,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 43.7,
+        "dist": 0.0078
+      },
+      {
+        "date": "2026-09-23",
+        "run_id": "2026-09-25_001107",
+        "bucket": "buyable",
+        "score": 0.9056,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 43.7,
+        "dist": 0.0265
+      },
+      {
+        "date": "2026-09-22",
+        "run_id": "2026-09-24_000820",
+        "bucket": "buyable",
+        "score": 0.9143,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 43.7,
+        "dist": 0.0188
+      },
+      {
+        "date": "2026-09-18",
+        "run_id": "2026-09-22_002549",
+        "bucket": "buyable",
+        "score": 0.9289,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 43.7,
+        "dist": 0.0261
+      }
+    ],
+    "RVTY": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.9027,
+        "gates": "CaNSLIM",
+        "ad": "C",
+        "pivot": 158.65,
+        "dist": 0.0036
+      },
+      {
+        "date": "2026-11-11",
+        "run_id": "2026-11-13_021814",
+        "bucket": "buyable",
+        "score": 0.9144,
+        "gates": "CaNsLIM",
+        "ad": "A",
+        "pivot": 158.35,
+        "dist": 0.0006
+      }
+    ],
+    "IDT": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.8916,
+        "gates": "CANSlIM",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.04
+      },
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "full_match",
+        "score": 0.9211,
+        "gates": "CANSLIM",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.036
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "full_match",
+        "score": 0.8368,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.0441
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "full_match",
+        "score": 0.843,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.0407
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "full_match",
+        "score": 0.8464,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.031
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "full_match",
+        "score": 0.8496,
+        "gates": "CANSLIm",
+        "ad": "A",
+        "pivot": 81.67,
+        "dist": 0.0244
+      },
+      {
+        "date": "2026-12-16",
+        "run_id": "2026-12-18_010737",
+        "bucket": "watchlist",
+        "score": 0.827,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.0514
+      },
+      {
+        "date": "2026-12-15",
+        "run_id": "2026-12-17_020034",
+        "bucket": "watchlist",
+        "score": 0.8065,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.0549
+      },
+      {
+        "date": "2026-12-11",
+        "run_id": "2026-12-14_094707",
+        "bucket": "buyable",
+        "score": 0.8012,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 81.67,
+        "dist": 0.0256
+      },
+      {
+        "date": "2026-10-15",
+        "run_id": "2026-10-17_000510",
+        "bucket": "basing",
+        "score": 0.8688,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-13",
+        "run_id": "2026-10-15_001246",
+        "bucket": "basing",
+        "score": 0.8701,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-12",
+        "run_id": "2026-10-14_004549",
+        "bucket": "basing",
+        "score": 0.8653,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-09",
+        "run_id": "2026-10-12_005227",
+        "bucket": "basing",
+        "score": 0.8694,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-06",
+        "run_id": "2026-10-08_012754",
+        "bucket": "basing",
+        "score": 0.8697,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-02",
+        "run_id": "2026-10-05_002039",
+        "bucket": "basing",
+        "score": 0.8602,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      }
+    ],
+    "FFIV": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.8885,
+        "gates": "CaNSLIM",
+        "ad": "C",
+        "pivot": 454.0,
+        "dist": 0.0116
+      },
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "buyable",
+        "score": 0.8917,
+        "gates": "CaNSLIM",
+        "ad": "C",
+        "pivot": 429.73,
+        "dist": -0.0474
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "buyable",
+        "score": 0.8052,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 429.73,
+        "dist": -0.0426
       },
       {
         "date": "2026-12-22",
         "run_id": "2026-12-24_020622",
         "bucket": "buyable",
-        "score": 0.8129,
-        "gates": "cANSlIm",
+        "score": 0.7988,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 429.73,
+        "dist": -0.0353
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "watchlist",
+        "score": 0.8124,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 429.73,
+        "dist": -0.0554
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "watchlist",
+        "score": 0.8122,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 429.73,
+        "dist": -0.0562
+      },
+      {
+        "date": "2026-12-16",
+        "run_id": "2026-12-18_010737",
+        "bucket": "buyable",
+        "score": 0.7952,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 429.73,
+        "dist": -0.0168
+      },
+      {
+        "date": "2026-12-08",
+        "run_id": "2026-12-09_061802",
+        "bucket": "basing",
+        "score": 0.7625,
+        "gates": "CaNSLIm",
+        "ad": "D",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-27",
+        "run_id": "2026-10-29_012623",
+        "bucket": "full_match",
+        "score": 0.9449,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 483.4,
+        "dist": 0.0497
+      },
+      {
+        "date": "2026-10-26",
+        "run_id": "2026-10-28_005121",
+        "bucket": "buyable",
+        "score": 0.9216,
+        "gates": "CANsLIM",
+        "ad": "A",
+        "pivot": 483.4,
+        "dist": 0.0451
+      },
+      {
+        "date": "2026-10-21",
+        "run_id": "2026-10-23_001648",
+        "bucket": "watchlist",
+        "score": 0.9022,
+        "gates": "CANsLIM",
         "ad": "B",
-        "pivot": 365.61,
-        "dist": 0.0168
+        "pivot": 483.4,
+        "dist": 0.0513
+      },
+      {
+        "date": "2026-08-06",
+        "run_id": "2026-08-07_012824",
+        "bucket": "basing",
+        "score": 0.9111,
+        "gates": "CANSlIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
       }
     ],
     "GM": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.8803,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 92.45,
+        "dist": 0.0175
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -4183,119 +3872,855 @@
         "dist": 0.0395
       }
     ],
-    "FFIV": [
+    "HEI": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.872,
+        "gates": "CANSlIM",
+        "ad": "C",
+        "pivot": 348.72,
+        "dist": 0.0046
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
-        "bucket": "buyable",
-        "score": 0.8917,
-        "gates": "CaNSLIM",
+        "bucket": "watchlist",
+        "score": 0.8656,
+        "gates": "CANSlIM",
         "ad": "C",
-        "pivot": 429.73,
-        "dist": -0.0474
+        "pivot": 373.89,
+        "dist": 0.0689
       },
       {
         "date": "2026-12-23",
         "run_id": "2026-12-25_020056",
-        "bucket": "buyable",
-        "score": 0.8052,
-        "gates": "CaNSLIm",
+        "bucket": "watchlist",
+        "score": 0.7856,
+        "gates": "CANSlIm",
         "ad": "C",
-        "pivot": 429.73,
-        "dist": -0.0426
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "buyable",
-        "score": 0.7988,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 429.73,
-        "dist": -0.0353
+        "pivot": 373.89,
+        "dist": 0.0736
       },
       {
         "date": "2026-12-21",
         "run_id": "2026-12-23_015427",
         "bucket": "watchlist",
-        "score": 0.8124,
-        "gates": "CaNSLIm",
+        "score": 0.7969,
+        "gates": "CANSlIm",
         "ad": "C",
-        "pivot": 429.73,
-        "dist": -0.0554
+        "pivot": 373.89,
+        "dist": 0.0591
       },
       {
         "date": "2026-12-18",
         "run_id": "2026-12-21_005209",
         "bucket": "watchlist",
-        "score": 0.8122,
-        "gates": "CaNSLIm",
+        "score": 0.8,
+        "gates": "CANSlIm",
         "ad": "C",
-        "pivot": 429.73,
-        "dist": -0.0562
+        "pivot": 373.89,
+        "dist": 0.0676
       },
       {
         "date": "2026-12-16",
         "run_id": "2026-12-18_010737",
-        "bucket": "buyable",
-        "score": 0.7952,
-        "gates": "CaNSLIm",
+        "bucket": "watchlist",
+        "score": 0.7864,
+        "gates": "caNSlIm",
         "ad": "C",
-        "pivot": 429.73,
-        "dist": -0.0168
+        "pivot": 373.89,
+        "dist": 0.0999
       },
       {
-        "date": "2026-12-08",
-        "run_id": "2026-12-09_061802",
+        "date": "2026-12-15",
+        "run_id": "2026-12-17_020034",
+        "bucket": "buyable",
+        "score": 0.8528,
+        "gates": "caNSlIm",
+        "ad": "B",
+        "pivot": 373.89,
+        "dist": 0.0438
+      },
+      {
+        "date": "2026-12-11",
+        "run_id": "2026-12-14_094707",
+        "bucket": "buyable",
+        "score": 0.8469,
+        "gates": "caNSLIm",
+        "ad": "A",
+        "pivot": 373.89,
+        "dist": 0.0266
+      },
+      {
+        "date": "2026-12-10",
+        "run_id": "2026-12-11_111709",
+        "bucket": "watchlist",
+        "score": 0.7896,
+        "gates": "caNslIm",
+        "ad": "B",
+        "pivot": 315.93,
+        "dist": -0.1202
+      },
+      {
+        "date": "2026-12-09",
+        "run_id": "2026-12-10_100614",
+        "bucket": "watchlist",
+        "score": 0.7638,
+        "gates": "caNslIm",
+        "ad": "A",
+        "pivot": 315.93,
+        "dist": -0.1381
+      },
+      {
+        "date": "2026-07-28",
+        "run_id": "2026-07-28_225241",
+        "bucket": "buyable",
+        "score": 0.9,
+        "gates": "CaNSlIM",
+        "ad": "A",
+        "pivot": 352.09,
+        "dist": -0.0322
+      },
+      {
+        "date": "2026-05-28",
+        "run_id": "2026-05-28_200507",
         "bucket": "basing",
-        "score": 0.7625,
-        "gates": "CaNSLIm",
-        "ad": "D",
+        "score": 0.89,
+        "gates": "CaNSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      }
+    ],
+    "HAE": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "buyable",
+        "score": 0.8683,
+        "gates": "caNsLIM",
+        "ad": "B",
+        "pivot": 136.45,
+        "dist": 0.0111
+      },
+      {
+        "date": "2026-11-17",
+        "run_id": "2026-11-18_031536",
+        "bucket": "watchlist",
+        "score": 0.9264,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": 132.1,
+        "dist": 0.0846
+      },
+      {
+        "date": "2026-11-16",
+        "run_id": "2026-11-17_041615",
+        "bucket": "watchlist",
+        "score": 0.9359,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": 132.1,
+        "dist": 0.0815
+      },
+      {
+        "date": "2026-11-13",
+        "run_id": "2026-11-16_013024",
+        "bucket": "watchlist",
+        "score": 0.9518,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 132.1,
+        "dist": 0.0693
+      },
+      {
+        "date": "2026-11-11",
+        "run_id": "2026-11-13_021814",
+        "bucket": "buyable",
+        "score": 0.957,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 120.64,
+        "dist": 0.0008
+      },
+      {
+        "date": "2026-11-10",
+        "run_id": "2026-11-11_013739",
+        "bucket": "basing",
+        "score": 0.9665,
+        "gates": "caNSLIM",
+        "ad": "A",
         "pivot": null,
         "dist": null
       },
       {
-        "date": "2026-10-27",
-        "run_id": "2026-10-29_012623",
-        "bucket": "full_match",
-        "score": 0.9449,
-        "gates": "CANSLIM",
+        "date": "2026-11-09",
+        "run_id": "2026-11-10_035438",
+        "bucket": "buyable",
+        "score": 0.9428,
+        "gates": "caNSLIM",
         "ad": "A",
-        "pivot": 483.4,
-        "dist": 0.0497
+        "pivot": 120.03,
+        "dist": 0.0152
+      },
+      {
+        "date": "2026-11-06",
+        "run_id": "2026-11-09_011957",
+        "bucket": "buyable",
+        "score": 0.9478,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": 120.03,
+        "dist": 0.0008
+      },
+      {
+        "date": "2026-11-05",
+        "run_id": "2026-11-07_012906",
+        "bucket": "basing",
+        "score": 0.9862,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-28",
+        "run_id": "2026-10-30_012817",
+        "bucket": "buyable",
+        "score": 0.9405,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 118.61,
+        "dist": 0.0024
       },
       {
         "date": "2026-10-26",
         "run_id": "2026-10-28_005121",
         "bucket": "buyable",
-        "score": 0.9216,
-        "gates": "CANsLIM",
+        "score": 0.9454,
+        "gates": "caNSLIM",
         "ad": "A",
-        "pivot": 483.4,
-        "dist": 0.0451
+        "pivot": 119.29,
+        "dist": 0.0008
+      },
+      {
+        "date": "2026-10-23",
+        "run_id": "2026-10-27_010127",
+        "bucket": "buyable",
+        "score": 0.9442,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 118.79,
+        "dist": 0.0024
+      },
+      {
+        "date": "2026-10-22",
+        "run_id": "2026-10-24_000955",
+        "bucket": "basing",
+        "score": 0.8744,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
       },
       {
         "date": "2026-10-21",
         "run_id": "2026-10-23_001648",
+        "bucket": "buyable",
+        "score": 0.9705,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 118.79,
+        "dist": 0.0141
+      },
+      {
+        "date": "2026-10-20",
+        "run_id": "2026-10-22_002047",
+        "bucket": "buyable",
+        "score": 0.9771,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 118.79,
+        "dist": 0.0049
+      },
+      {
+        "date": "2026-10-19",
+        "run_id": "2026-10-21_001606",
+        "bucket": "buyable",
+        "score": 0.9807,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 118.83,
+        "dist": 0.0008
+      },
+      {
+        "date": "2026-10-16",
+        "run_id": "2026-10-20_005044",
+        "bucket": "basing",
+        "score": 0.9799,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-15",
+        "run_id": "2026-10-17_000510",
+        "bucket": "basing",
+        "score": 0.9922,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-13",
+        "run_id": "2026-10-15_001246",
+        "bucket": "basing",
+        "score": 0.9931,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-12",
+        "run_id": "2026-10-14_004549",
+        "bucket": "basing",
+        "score": 0.9945,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-09",
+        "run_id": "2026-10-12_005227",
+        "bucket": "basing",
+        "score": 0.9679,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-08",
+        "run_id": "2026-10-10_012537",
+        "bucket": "basing",
+        "score": 0.8866,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-05",
+        "run_id": "2026-10-06_020010",
+        "bucket": "buyable",
+        "score": 0.9332,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 105.4,
+        "dist": 0.0068
+      },
+      {
+        "date": "2026-09-09",
+        "run_id": "2026-09-09_234200",
         "bucket": "watchlist",
-        "score": 0.9022,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": 483.4,
-        "dist": 0.0513
+        "score": 0.9201,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 109.67,
+        "dist": 0.0594
+      },
+      {
+        "date": "2026-09-08",
+        "run_id": "2026-09-08_234644",
+        "bucket": "watchlist",
+        "score": 0.9158,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 109.67,
+        "dist": 0.0623
+      },
+      {
+        "date": "2026-09-01",
+        "run_id": "2026-09-01_234154",
+        "bucket": "basing",
+        "score": 0.9186,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-31",
+        "run_id": "2026-09-01_005533",
+        "bucket": "basing",
+        "score": 0.9564,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-28",
+        "run_id": "2026-08-31_000356",
+        "bucket": "basing",
+        "score": 0.962,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-27",
+        "run_id": "2026-08-28_055344",
+        "bucket": "basing",
+        "score": 0.9657,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-26",
+        "run_id": "2026-08-27_022700",
+        "bucket": "basing",
+        "score": 0.9755,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-25",
+        "run_id": "2026-08-25_221740",
+        "bucket": "basing",
+        "score": 0.9825,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-24",
+        "run_id": "2026-08-24_221705",
+        "bucket": "basing",
+        "score": 0.9837,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-21",
+        "run_id": "2026-08-23_221310",
+        "bucket": "basing",
+        "score": 0.9852,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-20",
+        "run_id": "2026-08-20_221810",
+        "bucket": "basing",
+        "score": 0.9889,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-19",
+        "run_id": "2026-08-19_221544",
+        "bucket": "basing",
+        "score": 0.9889,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-18",
+        "run_id": "2026-08-18_221359",
+        "bucket": "basing",
+        "score": 0.9889,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-14",
+        "run_id": "2026-08-16_221224",
+        "bucket": "buyable",
+        "score": 0.947,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": 92.35,
+        "dist": 0.0168
+      },
+      {
+        "date": "2026-08-13",
+        "run_id": "2026-08-13_223233",
+        "bucket": "basing",
+        "score": 0.9465,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-12",
+        "run_id": "2026-08-12_223129",
+        "bucket": "basing",
+        "score": 0.9263,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-11",
+        "run_id": "2026-08-11_223328",
+        "bucket": "basing",
+        "score": 0.9315,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-10",
+        "run_id": "2026-08-10_222824",
+        "bucket": "basing",
+        "score": 0.9308,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-07",
+        "run_id": "2026-08-09_222110",
+        "bucket": "basing",
+        "score": 0.9706,
+        "gates": "caNsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
       },
       {
         "date": "2026-08-06",
         "run_id": "2026-08-07_012824",
         "bucket": "basing",
-        "score": 0.9111,
-        "gates": "CANSlIM",
-        "ad": "B",
+        "score": 0.9226,
+        "gates": "caNsLIM",
+        "ad": "A",
         "pivot": null,
         "dist": null
       }
     ],
+    "ANET": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.9435,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": 204.76,
+        "dist": -0.1462
+      },
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "watchlist",
+        "score": 0.9396,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": 204.76,
+        "dist": -0.1454
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "watchlist",
+        "score": 0.8636,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 204.76,
+        "dist": -0.1322
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "watchlist",
+        "score": 0.8394,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 204.76,
+        "dist": -0.1052
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "watchlist",
+        "score": 0.8587,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 204.76,
+        "dist": -0.1265
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "watchlist",
+        "score": 0.8602,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 204.76,
+        "dist": -0.1047
+      },
+      {
+        "date": "2026-12-16",
+        "run_id": "2026-12-18_010737",
+        "bucket": "buyable",
+        "score": 0.8135,
+        "gates": "CANsLIm",
+        "ad": "C",
+        "pivot": 204.76,
+        "dist": 0.0032
+      },
+      {
+        "date": "2026-12-15",
+        "run_id": "2026-12-17_020034",
+        "bucket": "watchlist",
+        "score": 0.7654,
+        "gates": "CANslIm",
+        "ad": "C",
+        "pivot": 204.76,
+        "dist": 0.0697
+      },
+      {
+        "date": "2026-12-10",
+        "run_id": "2026-12-11_111709",
+        "bucket": "watchlist",
+        "score": 0.7599,
+        "gates": "CANsLIm",
+        "ad": "C",
+        "pivot": 204.76,
+        "dist": 0.0815
+      },
+      {
+        "date": "2026-12-03",
+        "run_id": "2026-12-04_105325",
+        "bucket": "basing",
+        "score": 0.901,
+        "gates": "CANsLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-19",
+        "run_id": "2026-11-20_024639",
+        "bucket": "basing",
+        "score": 0.8131,
+        "gates": "CANsLIm",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-18",
+        "run_id": "2026-11-19_025412",
+        "bucket": "basing",
+        "score": 0.8125,
+        "gates": "CANsLIm",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-13",
+        "run_id": "2026-11-16_013024",
+        "bucket": "basing",
+        "score": 0.9101,
+        "gates": "CANsLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-05",
+        "run_id": "2026-10-06_020010",
+        "bucket": "buyable",
+        "score": 0.8862,
+        "gates": "CANslIM",
+        "ad": "A",
+        "pivot": 207.45,
+        "dist": 0.0027
+      },
+      {
+        "date": "2026-08-18",
+        "run_id": "2026-08-18_221359",
+        "bucket": "basing",
+        "score": 0.893,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-17",
+        "run_id": "2026-08-17_221519",
+        "bucket": "basing",
+        "score": 0.9404,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-14",
+        "run_id": "2026-08-16_221224",
+        "bucket": "basing",
+        "score": 0.9298,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-13",
+        "run_id": "2026-08-13_223233",
+        "bucket": "basing",
+        "score": 0.9438,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-12",
+        "run_id": "2026-08-12_223129",
+        "bucket": "basing",
+        "score": 0.9713,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-11",
+        "run_id": "2026-08-11_223328",
+        "bucket": "basing",
+        "score": 0.9556,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-10",
+        "run_id": "2026-08-10_222824",
+        "bucket": "basing",
+        "score": 0.9457,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-07",
+        "run_id": "2026-08-09_222110",
+        "bucket": "basing",
+        "score": 0.9362,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-06",
+        "run_id": "2026-08-07_012824",
+        "bucket": "basing",
+        "score": 0.9295,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-08-05",
+        "run_id": "2026-08-05_225031",
+        "bucket": "basing",
+        "score": 0.9218,
+        "gates": "CANsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      }
+    ],
+    "RELY": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.9417,
+        "gates": "cANSLIM",
+        "ad": "C",
+        "pivot": 25.77,
+        "dist": -0.0501
+      },
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "watchlist",
+        "score": 0.948,
+        "gates": "cANSLIM",
+        "ad": "C",
+        "pivot": 25.77,
+        "dist": -0.0629
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "watchlist",
+        "score": 0.8673,
+        "gates": "cANSLIm",
+        "ad": "C",
+        "pivot": 25.77,
+        "dist": -0.0667
+      },
+      {
+        "date": "2026-11-04",
+        "run_id": "2026-11-06_015703",
+        "bucket": "full_match",
+        "score": 0.92,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": 24.91,
+        "dist": -0.0871
+      }
+    ],
     "FTNT": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.9337,
+        "gates": "cANsLIM",
+        "ad": "C",
+        "pivot": 186.47,
+        "dist": -0.0875
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -5067,271 +5492,311 @@
         "dist": null
       }
     ],
-    "RELY": [
+    "KNTK": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.9097,
+        "gates": "CaNSLIM",
+        "ad": "C",
+        "pivot": 56.23,
+        "dist": -0.0532
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
         "bucket": "watchlist",
-        "score": 0.948,
-        "gates": "cANSLIM",
+        "score": 0.9069,
+        "gates": "CaNSLIM",
         "ad": "C",
-        "pivot": 25.77,
-        "dist": -0.0629
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "watchlist",
-        "score": 0.8673,
-        "gates": "cANSLIm",
-        "ad": "C",
-        "pivot": 25.77,
-        "dist": -0.0667
-      },
-      {
-        "date": "2026-11-04",
-        "run_id": "2026-11-06_015703",
-        "bucket": "full_match",
-        "score": 0.92,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": 24.91,
-        "dist": -0.0871
-      }
-    ],
-    "ANET": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "watchlist",
-        "score": 0.9396,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": 204.76,
-        "dist": -0.1454
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "watchlist",
-        "score": 0.8636,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 204.76,
-        "dist": -0.1322
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "watchlist",
-        "score": 0.8394,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 204.76,
-        "dist": -0.1052
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "watchlist",
-        "score": 0.8587,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 204.76,
-        "dist": -0.1265
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "watchlist",
-        "score": 0.8602,
-        "gates": "CANsLIm",
-        "ad": "B",
-        "pivot": 204.76,
-        "dist": -0.1047
-      },
-      {
-        "date": "2026-12-16",
-        "run_id": "2026-12-18_010737",
-        "bucket": "buyable",
-        "score": 0.8135,
-        "gates": "CANsLIm",
-        "ad": "C",
-        "pivot": 204.76,
-        "dist": 0.0032
+        "pivot": 56.23,
+        "dist": -0.0518
       },
       {
         "date": "2026-12-15",
         "run_id": "2026-12-17_020034",
         "bucket": "watchlist",
-        "score": 0.7654,
-        "gates": "CANslIm",
+        "score": 0.8267,
+        "gates": "CaNsLIm",
         "ad": "C",
-        "pivot": 204.76,
-        "dist": 0.0697
+        "pivot": 61.0,
+        "dist": 0.0703
+      },
+      {
+        "date": "2026-12-11",
+        "run_id": "2026-12-14_094707",
+        "bucket": "watchlist",
+        "score": 0.8268,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 61.0,
+        "dist": 0.072
       },
       {
         "date": "2026-12-10",
         "run_id": "2026-12-11_111709",
         "bucket": "watchlist",
-        "score": 0.7599,
-        "gates": "CANsLIm",
+        "score": 0.8433,
+        "gates": "CaNSLIm",
         "ad": "C",
-        "pivot": 204.76,
-        "dist": 0.0815
+        "pivot": 52.64,
+        "dist": -0.1087
+      },
+      {
+        "date": "2026-12-09",
+        "run_id": "2026-12-10_100614",
+        "bucket": "buyable",
+        "score": 0.8479,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 59.86,
+        "dist": 0.017
+      },
+      {
+        "date": "2026-12-08",
+        "run_id": "2026-12-09_061802",
+        "bucket": "buyable",
+        "score": 0.8438,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 59.86,
+        "dist": 0.01
+      },
+      {
+        "date": "2026-12-07",
+        "run_id": "2026-12-08_072213",
+        "bucket": "buyable",
+        "score": 0.8489,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 59.86,
+        "dist": 0.0175
+      },
+      {
+        "date": "2026-12-04",
+        "run_id": "2026-12-07_025755",
+        "bucket": "buyable",
+        "score": 0.8477,
+        "gates": "CaNSLIm",
+        "ad": "C",
+        "pivot": 61.0,
+        "dist": 0.0313
       },
       {
         "date": "2026-12-03",
         "run_id": "2026-12-04_105325",
-        "bucket": "basing",
-        "score": 0.901,
-        "gates": "CANsLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-19",
-        "run_id": "2026-11-20_024639",
-        "bucket": "basing",
-        "score": 0.8131,
-        "gates": "CANsLIm",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-18",
-        "run_id": "2026-11-19_025412",
-        "bucket": "basing",
-        "score": 0.8125,
-        "gates": "CANsLIm",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-13",
-        "run_id": "2026-11-16_013024",
-        "bucket": "basing",
-        "score": 0.9101,
-        "gates": "CANsLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-05",
-        "run_id": "2026-10-06_020010",
         "bucket": "buyable",
-        "score": 0.8862,
-        "gates": "CANslIM",
+        "score": 0.943,
+        "gates": "CaNSLIM",
+        "ad": "C",
+        "pivot": 61.0,
+        "dist": 0.0466
+      },
+      {
+        "date": "2026-12-02",
+        "run_id": "2026-12-02_170841",
+        "bucket": "buyable",
+        "score": 0.9512,
+        "gates": "CaNSLIM",
+        "ad": "C",
+        "pivot": 60.86,
+        "dist": 0.0112
+      },
+      {
+        "date": "2026-09-18",
+        "run_id": "2026-09-22_002549",
+        "bucket": "watchlist",
+        "score": 0.907,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 57.02,
+        "dist": 0.0617
+      },
+      {
+        "date": "2026-09-17",
+        "run_id": "2026-09-17_234923",
+        "bucket": "watchlist",
+        "score": 0.8889,
+        "gates": "CaNslIM",
         "ad": "A",
-        "pivot": 207.45,
+        "pivot": 57.02,
+        "dist": 0.0586
+      },
+      {
+        "date": "2026-09-16",
+        "run_id": "2026-09-16_235933",
+        "bucket": "buyable",
+        "score": 0.8857,
+        "gates": "CaNSlIM",
+        "ad": "A",
+        "pivot": 54.85,
         "dist": 0.0027
       },
       {
-        "date": "2026-08-18",
-        "run_id": "2026-08-18_221359",
-        "bucket": "basing",
-        "score": 0.893,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-17",
-        "run_id": "2026-08-17_221519",
-        "bucket": "basing",
-        "score": 0.9404,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-14",
-        "run_id": "2026-08-16_221224",
-        "bucket": "basing",
-        "score": 0.9298,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-13",
-        "run_id": "2026-08-13_223233",
-        "bucket": "basing",
-        "score": 0.9438,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-12",
-        "run_id": "2026-08-12_223129",
-        "bucket": "basing",
-        "score": 0.9713,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-11",
-        "run_id": "2026-08-11_223328",
-        "bucket": "basing",
-        "score": 0.9556,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-10",
-        "run_id": "2026-08-10_222824",
-        "bucket": "basing",
-        "score": 0.9457,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-07",
-        "run_id": "2026-08-09_222110",
-        "bucket": "basing",
-        "score": 0.9362,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-06",
-        "run_id": "2026-08-07_012824",
-        "bucket": "basing",
-        "score": 0.9295,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-05",
-        "run_id": "2026-08-05_225031",
-        "bucket": "basing",
-        "score": 0.9218,
-        "gates": "CANsLIM",
+        "date": "2026-09-15",
+        "run_id": "2026-09-15_235126",
+        "bucket": "buyable",
+        "score": 0.8861,
+        "gates": "CaNSlIM",
         "ad": "A",
-        "pivot": null,
-        "dist": null
+        "pivot": 54.85,
+        "dist": 0.0027
+      }
+    ],
+    "WELL": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.9095,
+        "gates": "caNsLIM",
+        "ad": "C",
+        "pivot": 243.14,
+        "dist": -0.0911
+      },
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "watchlist",
+        "score": 0.8982,
+        "gates": "caNsLIM",
+        "ad": "C",
+        "pivot": 243.14,
+        "dist": -0.0974
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "watchlist",
+        "score": 0.8423,
+        "gates": "caNsLIm",
+        "ad": "C",
+        "pivot": 243.14,
+        "dist": -0.0809
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "watchlist",
+        "score": 0.8454,
+        "gates": "caNSlIm",
+        "ad": "C",
+        "pivot": 243.14,
+        "dist": -0.0638
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "watchlist",
+        "score": 0.8392,
+        "gates": "caNslIm",
+        "ad": "C",
+        "pivot": 243.14,
+        "dist": -0.0511
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "buyable",
+        "score": 0.8313,
+        "gates": "caNslIm",
+        "ad": "C",
+        "pivot": 243.14,
+        "dist": -0.0425
+      },
+      {
+        "date": "2026-11-25",
+        "run_id": "2026-11-27_035343",
+        "bucket": "buyable",
+        "score": 0.7774,
+        "gates": "caNSlIm",
+        "ad": "C",
+        "pivot": 249.85,
+        "dist": 0.0147
+      },
+      {
+        "date": "2026-11-06",
+        "run_id": "2026-11-09_011957",
+        "bucket": "buyable",
+        "score": 0.9073,
+        "gates": "caNSlIM",
+        "ad": "C",
+        "pivot": 249.22,
+        "dist": 0.0169
+      },
+      {
+        "date": "2026-11-05",
+        "run_id": "2026-11-07_012906",
+        "bucket": "buyable",
+        "score": 0.9119,
+        "gates": "caNSlIM",
+        "ad": "C",
+        "pivot": 249.22,
+        "dist": 0.0152
+      },
+      {
+        "date": "2026-07-02",
+        "run_id": "2026-07-05_225422",
+        "bucket": "buyable",
+        "score": 0.9376,
+        "gates": "CaNSlIM",
+        "ad": "B",
+        "pivot": 236.16,
+        "dist": 0.0004
+      },
+      {
+        "date": "2026-05-28",
+        "run_id": "2026-05-28_200507",
+        "bucket": "watchlist",
+        "score": 0.89,
+        "gates": "CaNSlIM",
+        "ad": "D",
+        "pivot": 221.78,
+        "dist": 0.051
+      },
+      {
+        "date": "2026-05-27",
+        "run_id": "2026-05-27_232939",
+        "bucket": "buyable",
+        "score": 0.9,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 221.78,
+        "dist": 0.034
+      },
+      {
+        "date": "2026-05-23",
+        "run_id": "2026-05-23_010249",
+        "bucket": "buyable",
+        "score": 0.92,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 221.78,
+        "dist": 0.025
+      },
+      {
+        "date": "2026-05-21",
+        "run_id": "2026-05-21_000903",
+        "bucket": "buyable",
+        "score": 0.93,
+        "gates": "CaNSlIM",
+        "ad": "C",
+        "pivot": 221.78,
+        "dist": 0.014
       }
     ],
     "FIGS": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.8881,
+        "gates": "caNSLIM",
+        "ad": "B",
+        "pivot": 24.36,
+        "dist": 0.0985
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -5783,463 +6248,17 @@
         "dist": null
       }
     ],
-    "KNTK": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "watchlist",
-        "score": 0.9069,
-        "gates": "CaNSLIM",
-        "ad": "C",
-        "pivot": 56.23,
-        "dist": -0.0518
-      },
-      {
-        "date": "2026-12-15",
-        "run_id": "2026-12-17_020034",
-        "bucket": "watchlist",
-        "score": 0.8267,
-        "gates": "CaNsLIm",
-        "ad": "C",
-        "pivot": 61.0,
-        "dist": 0.0703
-      },
-      {
-        "date": "2026-12-11",
-        "run_id": "2026-12-14_094707",
-        "bucket": "watchlist",
-        "score": 0.8268,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 61.0,
-        "dist": 0.072
-      },
-      {
-        "date": "2026-12-10",
-        "run_id": "2026-12-11_111709",
-        "bucket": "watchlist",
-        "score": 0.8433,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 52.64,
-        "dist": -0.1087
-      },
-      {
-        "date": "2026-12-09",
-        "run_id": "2026-12-10_100614",
-        "bucket": "buyable",
-        "score": 0.8479,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 59.86,
-        "dist": 0.017
-      },
-      {
-        "date": "2026-12-08",
-        "run_id": "2026-12-09_061802",
-        "bucket": "buyable",
-        "score": 0.8438,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 59.86,
-        "dist": 0.01
-      },
-      {
-        "date": "2026-12-07",
-        "run_id": "2026-12-08_072213",
-        "bucket": "buyable",
-        "score": 0.8489,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 59.86,
-        "dist": 0.0175
-      },
-      {
-        "date": "2026-12-04",
-        "run_id": "2026-12-07_025755",
-        "bucket": "buyable",
-        "score": 0.8477,
-        "gates": "CaNSLIm",
-        "ad": "C",
-        "pivot": 61.0,
-        "dist": 0.0313
-      },
-      {
-        "date": "2026-12-03",
-        "run_id": "2026-12-04_105325",
-        "bucket": "buyable",
-        "score": 0.943,
-        "gates": "CaNSLIM",
-        "ad": "C",
-        "pivot": 61.0,
-        "dist": 0.0466
-      },
-      {
-        "date": "2026-12-02",
-        "run_id": "2026-12-02_170841",
-        "bucket": "buyable",
-        "score": 0.9512,
-        "gates": "CaNSLIM",
-        "ad": "C",
-        "pivot": 60.86,
-        "dist": 0.0112
-      },
-      {
-        "date": "2026-09-18",
-        "run_id": "2026-09-22_002549",
-        "bucket": "watchlist",
-        "score": 0.907,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 57.02,
-        "dist": 0.0617
-      },
-      {
-        "date": "2026-09-17",
-        "run_id": "2026-09-17_234923",
-        "bucket": "watchlist",
-        "score": 0.8889,
-        "gates": "CaNslIM",
-        "ad": "A",
-        "pivot": 57.02,
-        "dist": 0.0586
-      },
-      {
-        "date": "2026-09-16",
-        "run_id": "2026-09-16_235933",
-        "bucket": "buyable",
-        "score": 0.8857,
-        "gates": "CaNSlIM",
-        "ad": "A",
-        "pivot": 54.85,
-        "dist": 0.0027
-      },
-      {
-        "date": "2026-09-15",
-        "run_id": "2026-09-15_235126",
-        "bucket": "buyable",
-        "score": 0.8861,
-        "gates": "CaNSlIM",
-        "ad": "A",
-        "pivot": 54.85,
-        "dist": 0.0027
-      }
-    ],
-    "WELL": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "watchlist",
-        "score": 0.8982,
-        "gates": "caNsLIM",
-        "ad": "C",
-        "pivot": 243.14,
-        "dist": -0.0974
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "watchlist",
-        "score": 0.8423,
-        "gates": "caNsLIm",
-        "ad": "C",
-        "pivot": 243.14,
-        "dist": -0.0809
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "watchlist",
-        "score": 0.8454,
-        "gates": "caNSlIm",
-        "ad": "C",
-        "pivot": 243.14,
-        "dist": -0.0638
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "watchlist",
-        "score": 0.8392,
-        "gates": "caNslIm",
-        "ad": "C",
-        "pivot": 243.14,
-        "dist": -0.0511
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "buyable",
-        "score": 0.8313,
-        "gates": "caNslIm",
-        "ad": "C",
-        "pivot": 243.14,
-        "dist": -0.0425
-      },
-      {
-        "date": "2026-11-25",
-        "run_id": "2026-11-27_035343",
-        "bucket": "buyable",
-        "score": 0.7774,
-        "gates": "caNSlIm",
-        "ad": "C",
-        "pivot": 249.85,
-        "dist": 0.0147
-      },
-      {
-        "date": "2026-11-06",
-        "run_id": "2026-11-09_011957",
-        "bucket": "buyable",
-        "score": 0.9073,
-        "gates": "caNSlIM",
-        "ad": "C",
-        "pivot": 249.22,
-        "dist": 0.0169
-      },
-      {
-        "date": "2026-11-05",
-        "run_id": "2026-11-07_012906",
-        "bucket": "buyable",
-        "score": 0.9119,
-        "gates": "caNSlIM",
-        "ad": "C",
-        "pivot": 249.22,
-        "dist": 0.0152
-      },
-      {
-        "date": "2026-07-02",
-        "run_id": "2026-07-05_225422",
-        "bucket": "buyable",
-        "score": 0.9376,
-        "gates": "CaNSlIM",
-        "ad": "B",
-        "pivot": 236.16,
-        "dist": 0.0004
-      },
-      {
-        "date": "2026-05-28",
-        "run_id": "2026-05-28_200507",
-        "bucket": "watchlist",
-        "score": 0.89,
-        "gates": "CaNSlIM",
-        "ad": "D",
-        "pivot": 221.78,
-        "dist": 0.051
-      },
-      {
-        "date": "2026-05-27",
-        "run_id": "2026-05-27_232939",
-        "bucket": "buyable",
-        "score": 0.9,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 221.78,
-        "dist": 0.034
-      },
-      {
-        "date": "2026-05-23",
-        "run_id": "2026-05-23_010249",
-        "bucket": "buyable",
-        "score": 0.92,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 221.78,
-        "dist": 0.025
-      },
-      {
-        "date": "2026-05-21",
-        "run_id": "2026-05-21_000903",
-        "bucket": "buyable",
-        "score": 0.93,
-        "gates": "CaNSlIM",
-        "ad": "C",
-        "pivot": 221.78,
-        "dist": 0.014
-      }
-    ],
-    "CRVL": [
-      {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "watchlist",
-        "score": 0.883,
-        "gates": "cANSlIM",
-        "ad": "C",
-        "pivot": 95.15,
-        "dist": 0.1125
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "watchlist",
-        "score": 0.7969,
-        "gates": "cANSlIm",
-        "ad": "C",
-        "pivot": 95.15,
-        "dist": 0.1104
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "watchlist",
-        "score": 0.8147,
-        "gates": "cANSLIm",
-        "ad": "C",
-        "pivot": 95.15,
-        "dist": 0.1025
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "watchlist",
-        "score": 0.7949,
-        "gates": "cANSlIm",
-        "ad": "C",
-        "pivot": 95.15,
-        "dist": 0.1157
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "watchlist",
-        "score": 0.8012,
-        "gates": "cANSlIm",
-        "ad": "B",
-        "pivot": 95.15,
-        "dist": 0.1018
-      },
-      {
-        "date": "2026-12-11",
-        "run_id": "2026-12-14_094707",
-        "bucket": "watchlist",
-        "score": 0.7726,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 95.15,
-        "dist": 0.0602
-      },
-      {
-        "date": "2026-12-04",
-        "run_id": "2026-12-07_025755",
-        "bucket": "buyable",
-        "score": 0.7974,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 95.15,
-        "dist": 0.0257
-      },
-      {
-        "date": "2026-12-03",
-        "run_id": "2026-12-04_105325",
-        "bucket": "buyable",
-        "score": 0.9502,
-        "gates": "cANsLIM",
-        "ad": "A",
-        "pivot": 94.89,
-        "dist": 0.0149
-      },
-      {
-        "date": "2026-12-02",
-        "run_id": "2026-12-02_170841",
-        "bucket": "buyable",
-        "score": 0.9386,
-        "gates": "cANsLIM",
-        "ad": "A",
-        "pivot": 94.89,
-        "dist": 0.0254
-      },
-      {
-        "date": "2026-11-27",
-        "run_id": "2026-11-30_030316",
-        "bucket": "basing",
-        "score": 0.844,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-25",
-        "run_id": "2026-11-27_035343",
-        "bucket": "buyable",
-        "score": 0.8862,
-        "gates": "cANSLIm",
-        "ad": "A",
-        "pivot": 92.98,
-        "dist": 0.0158
-      },
-      {
-        "date": "2026-11-24",
-        "run_id": "2026-11-25_044351",
-        "bucket": "buyable",
-        "score": 0.8722,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 90.81,
-        "dist": 0.0199
-      },
-      {
-        "date": "2026-11-23",
-        "run_id": "2026-11-24_054157",
-        "bucket": "watchlist",
-        "score": 0.8369,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 90.81,
-        "dist": 0.0504
-      },
-      {
-        "date": "2026-11-20",
-        "run_id": "2026-11-23_020610",
-        "bucket": "buyable",
-        "score": 0.8427,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 90.81,
-        "dist": 0.0279
-      },
-      {
-        "date": "2026-11-19",
-        "run_id": "2026-11-20_024639",
-        "bucket": "buyable",
-        "score": 0.792,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 90.81,
-        "dist": 0.038
-      },
-      {
-        "date": "2026-11-18",
-        "run_id": "2026-11-19_025412",
-        "bucket": "buyable",
-        "score": 0.8028,
-        "gates": "cANsLIm",
-        "ad": "A",
-        "pivot": 90.81,
-        "dist": 0.0214
-      },
-      {
-        "date": "2026-11-16",
-        "run_id": "2026-11-17_041615",
-        "bucket": "buyable",
-        "score": 0.95,
-        "gates": "cANSLIM",
-        "ad": "A",
-        "pivot": 89.86,
-        "dist": 0.028
-      },
-      {
-        "date": "2026-10-08",
-        "run_id": "2026-10-10_012537",
-        "bucket": "buyable",
-        "score": 0.8712,
-        "gates": "cANslIM",
-        "ad": "A",
-        "pivot": 73.1,
-        "dist": -0.0445
-      }
-    ],
     "UPBD": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "watchlist",
+        "score": 0.8827,
+        "gates": "caNSLIM",
+        "ad": "A",
+        "pivot": 34.15,
+        "dist": 0.0887
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -6491,119 +6510,17 @@
         "dist": null
       }
     ],
-    "HEI": [
+    "SONO": [
       {
-        "date": "2026-12-24",
-        "run_id": "2026-12-27_010823",
-        "bucket": "watchlist",
-        "score": 0.8656,
-        "gates": "CANSlIM",
-        "ad": "C",
-        "pivot": 373.89,
-        "dist": 0.0689
-      },
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "watchlist",
-        "score": 0.7856,
-        "gates": "CANSlIm",
-        "ad": "C",
-        "pivot": 373.89,
-        "dist": 0.0736
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "watchlist",
-        "score": 0.7969,
-        "gates": "CANSlIm",
-        "ad": "C",
-        "pivot": 373.89,
-        "dist": 0.0591
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "watchlist",
-        "score": 0.8,
-        "gates": "CANSlIm",
-        "ad": "C",
-        "pivot": 373.89,
-        "dist": 0.0676
-      },
-      {
-        "date": "2026-12-16",
-        "run_id": "2026-12-18_010737",
-        "bucket": "watchlist",
-        "score": 0.7864,
-        "gates": "caNSlIm",
-        "ad": "C",
-        "pivot": 373.89,
-        "dist": 0.0999
-      },
-      {
-        "date": "2026-12-15",
-        "run_id": "2026-12-17_020034",
-        "bucket": "buyable",
-        "score": 0.8528,
-        "gates": "caNSlIm",
-        "ad": "B",
-        "pivot": 373.89,
-        "dist": 0.0438
-      },
-      {
-        "date": "2026-12-11",
-        "run_id": "2026-12-14_094707",
-        "bucket": "buyable",
-        "score": 0.8469,
-        "gates": "caNSLIm",
-        "ad": "A",
-        "pivot": 373.89,
-        "dist": 0.0266
-      },
-      {
-        "date": "2026-12-10",
-        "run_id": "2026-12-11_111709",
-        "bucket": "watchlist",
-        "score": 0.7896,
-        "gates": "caNslIm",
-        "ad": "B",
-        "pivot": 315.93,
-        "dist": -0.1202
-      },
-      {
-        "date": "2026-12-09",
-        "run_id": "2026-12-10_100614",
-        "bucket": "watchlist",
-        "score": 0.7638,
-        "gates": "caNslIm",
-        "ad": "A",
-        "pivot": 315.93,
-        "dist": -0.1381
-      },
-      {
-        "date": "2026-07-28",
-        "run_id": "2026-07-28_225241",
-        "bucket": "buyable",
-        "score": 0.9,
-        "gates": "CaNSlIM",
-        "ad": "A",
-        "pivot": 352.09,
-        "dist": -0.0322
-      },
-      {
-        "date": "2026-05-28",
-        "run_id": "2026-05-28_200507",
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
         "bucket": "basing",
-        "score": 0.89,
-        "gates": "CaNSlIM",
+        "score": 0.9136,
+        "gates": "CANSlIM",
         "ad": "A",
         "pivot": null,
         "dist": null
-      }
-    ],
-    "SONO": [
+      },
       {
         "date": "2026-12-24",
         "run_id": "2026-12-27_010823",
@@ -6703,6 +6620,1248 @@
         "ad": "A",
         "pivot": null,
         "dist": null
+      }
+    ],
+    "CMBT": [
+      {
+        "date": "2026-12-28",
+        "run_id": "2026-12-30_022154",
+        "bucket": "basing",
+        "score": 0.8846,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "buyable",
+        "score": 0.7916,
+        "gates": "CANsLIm",
+        "ad": "D",
+        "pivot": 20.54,
+        "dist": 0.0066
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "buyable",
+        "score": 0.8149,
+        "gates": "CANsLIm",
+        "ad": "D",
+        "pivot": 20.38,
+        "dist": 0.0155
+      },
+      {
+        "date": "2026-10-23",
+        "run_id": "2026-10-27_010127",
+        "bucket": "full_match",
+        "score": 0.8804,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-22",
+        "run_id": "2026-10-24_000955",
+        "bucket": "full_match",
+        "score": 0.8712,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-21",
+        "run_id": "2026-10-23_001648",
+        "bucket": "full_match",
+        "score": 0.8785,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-20",
+        "run_id": "2026-10-22_002047",
+        "bucket": "full_match",
+        "score": 0.8533,
+        "gates": "CAnSLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-19",
+        "run_id": "2026-10-21_001606",
+        "bucket": "full_match",
+        "score": 0.8597,
+        "gates": "CAnSLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-16",
+        "run_id": "2026-10-20_005044",
+        "bucket": "full_match",
+        "score": 0.8555,
+        "gates": "CAnSLIM",
+        "ad": "D",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-15",
+        "run_id": "2026-10-17_000510",
+        "bucket": "full_match",
+        "score": 0.8664,
+        "gates": "CANSLIM",
+        "ad": "C",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-13",
+        "run_id": "2026-10-15_001246",
+        "bucket": "buyable",
+        "score": 0.9393,
+        "gates": "CANsLIM",
+        "ad": "A",
+        "pivot": 21.29,
+        "dist": 0.0235
+      },
+      {
+        "date": "2026-10-12",
+        "run_id": "2026-10-14_004549",
+        "bucket": "full_match",
+        "score": 0.9538,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 21.29,
+        "dist": 0.0174
+      },
+      {
+        "date": "2026-10-09",
+        "run_id": "2026-10-12_005227",
+        "bucket": "buyable",
+        "score": 0.9076,
+        "gates": "CANsLIM",
+        "ad": "A",
+        "pivot": 20.99,
+        "dist": 0.0183
+      },
+      {
+        "date": "2026-09-22",
+        "run_id": "2026-09-24_000820",
+        "bucket": "full_match",
+        "score": 0.9244,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 20.92,
+        "dist": 0.0602
+      },
+      {
+        "date": "2026-09-18",
+        "run_id": "2026-09-22_002549",
+        "bucket": "full_match",
+        "score": 0.9457,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-09-17",
+        "run_id": "2026-09-17_234923",
+        "bucket": "full_match",
+        "score": 0.9521,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-09-16",
+        "run_id": "2026-09-16_235933",
+        "bucket": "full_match",
+        "score": 0.9494,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 19.66,
+        "dist": 0.0051
+      },
+      {
+        "date": "2026-09-15",
+        "run_id": "2026-09-15_235126",
+        "bucket": "full_match",
+        "score": 0.9495,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 19.66,
+        "dist": 0.0051
+      },
+      {
+        "date": "2026-09-11",
+        "run_id": "2026-09-15_000630",
+        "bucket": "full_match",
+        "score": 0.9479,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 20.01,
+        "dist": 0.0262
+      },
+      {
+        "date": "2026-09-10",
+        "run_id": "2026-09-10_233457",
+        "bucket": "full_match",
+        "score": 0.9489,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 20.01,
+        "dist": 0.0312
+      },
+      {
+        "date": "2026-09-09",
+        "run_id": "2026-09-09_234200",
+        "bucket": "full_match",
+        "score": 0.9398,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 20.01,
+        "dist": 0.0327
+      },
+      {
+        "date": "2026-09-08",
+        "run_id": "2026-09-08_234644",
+        "bucket": "full_match",
+        "score": 0.9448,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-09-04",
+        "run_id": "2026-09-07_235255",
+        "bucket": "full_match",
+        "score": 0.9494,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-09-03",
+        "run_id": "2026-09-03_234313",
+        "bucket": "full_match",
+        "score": 0.9418,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 19.14,
+        "dist": 0.023
+      },
+      {
+        "date": "2026-09-02",
+        "run_id": "2026-09-02_234256",
+        "bucket": "full_match",
+        "score": 0.9483,
+        "gates": "CANSLIM",
+        "ad": "B",
+        "pivot": 18.95,
+        "dist": 0.0106
+      },
+      {
+        "date": "2026-09-01",
+        "run_id": "2026-09-01_234154",
+        "bucket": "full_match",
+        "score": 0.945,
+        "gates": "CANSLIM",
+        "ad": "B",
+        "pivot": 18.95,
+        "dist": 0.0359
+      },
+      {
+        "date": "2026-08-31",
+        "run_id": "2026-09-01_005533",
+        "bucket": "full_match",
+        "score": 0.9394,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": 18.95,
+        "dist": 0.0354
+      },
+      {
+        "date": "2026-08-28",
+        "run_id": "2026-08-31_000356",
+        "bucket": "buyable",
+        "score": 0.9062,
+        "gates": "CANsLIM",
+        "ad": "A",
+        "pivot": 18.95,
+        "dist": 0.0317
+      },
+      {
+        "date": "2026-08-27",
+        "run_id": "2026-08-28_055344",
+        "bucket": "buyable",
+        "score": 0.8975,
+        "gates": "CANsLIM",
+        "ad": "B",
+        "pivot": 18.62,
+        "dist": 0.0183
+      },
+      {
+        "date": "2026-05-23",
+        "run_id": "2026-05-23_010249",
+        "bucket": "full_match",
+        "score": 0.91,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-05-21",
+        "run_id": "2026-05-21_000903",
+        "bucket": "full_match",
+        "score": 0.93,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-05-19",
+        "run_id": "2026-05-19_223556",
+        "bucket": "full_match",
+        "score": 0.93,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      }
+    ],
+    "VIRT": [
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "full_match",
+        "score": 0.8809,
+        "gates": "CAnSLIM",
+        "ad": "D",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "full_match",
+        "score": 0.7903,
+        "gates": "CAnSLIm",
+        "ad": "D",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "full_match",
+        "score": 0.7933,
+        "gates": "CAnSLIm",
+        "ad": "D",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "full_match",
+        "score": 0.7947,
+        "gates": "CAnSLIm",
+        "ad": "D",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-12-11",
+        "run_id": "2026-12-14_094707",
+        "bucket": "full_match",
+        "score": 0.819,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 62.75,
+        "dist": 0.0602
+      },
+      {
+        "date": "2026-12-10",
+        "run_id": "2026-12-11_111709",
+        "bucket": "full_match",
+        "score": 0.8119,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 62.75,
+        "dist": 0.058
+      },
+      {
+        "date": "2026-12-09",
+        "run_id": "2026-12-10_100614",
+        "bucket": "buyable",
+        "score": 0.831,
+        "gates": "CANsLIm",
+        "ad": "B",
+        "pivot": 62.75,
+        "dist": 0.0025
+      },
+      {
+        "date": "2026-12-08",
+        "run_id": "2026-12-09_061802",
+        "bucket": "full_match",
+        "score": 0.8118,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 62.74,
+        "dist": 0.0445
+      },
+      {
+        "date": "2026-12-07",
+        "run_id": "2026-12-08_072213",
+        "bucket": "full_match",
+        "score": 0.803,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 62.74,
+        "dist": 0.0547
+      },
+      {
+        "date": "2026-12-04",
+        "run_id": "2026-12-07_025755",
+        "bucket": "full_match",
+        "score": 0.819,
+        "gates": "CANSLIm",
+        "ad": "B",
+        "pivot": 62.74,
+        "dist": 0.0281
+      },
+      {
+        "date": "2026-12-03",
+        "run_id": "2026-12-04_105325",
+        "bucket": "full_match",
+        "score": 0.8879,
+        "gates": "CANSLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-07-02",
+        "run_id": "2026-07-05_225422",
+        "bucket": "full_match",
+        "score": 0.9378,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-07-01",
+        "run_id": "2026-07-01_230435",
+        "bucket": "full_match",
+        "score": 0.9381,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-06-26",
+        "run_id": "2026-06-28_225621",
+        "bucket": "basing",
+        "score": 0.9427,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-06-25",
+        "run_id": "2026-06-25_230948",
+        "bucket": "full_match",
+        "score": 0.932,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-06-24",
+        "run_id": "2026-06-24_225958",
+        "bucket": "full_match",
+        "score": 0.951,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-06-23",
+        "run_id": "2026-06-23_230124",
+        "bucket": "full_match",
+        "score": 0.96,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      }
+    ],
+    "AER": [
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "buyable",
+        "score": 0.9435,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0351
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "buyable",
+        "score": 0.8498,
+        "gates": "CANSlIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0455
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "buyable",
+        "score": 0.8354,
+        "gates": "CANSlIm",
+        "ad": "A",
+        "pivot": 172.77,
+        "dist": 0.0006
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "buyable",
+        "score": 0.8348,
+        "gates": "CANSlIm",
+        "ad": "A",
+        "pivot": 172.14,
+        "dist": 0.0006
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "watchlist",
+        "score": 0.8307,
+        "gates": "CANSlIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0717
+      },
+      {
+        "date": "2026-12-16",
+        "run_id": "2026-12-18_010737",
+        "bucket": "full_match",
+        "score": 0.8421,
+        "gates": "CANSLIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.077
+      },
+      {
+        "date": "2026-12-15",
+        "run_id": "2026-12-17_020034",
+        "bucket": "watchlist",
+        "score": 0.8251,
+        "gates": "CANSlIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0879
+      },
+      {
+        "date": "2026-12-11",
+        "run_id": "2026-12-14_094707",
+        "bucket": "full_match",
+        "score": 0.8715,
+        "gates": "CANSLIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0626
+      },
+      {
+        "date": "2026-12-10",
+        "run_id": "2026-12-11_111709",
+        "bucket": "full_match",
+        "score": 0.8451,
+        "gates": "CANSLIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0752
+      },
+      {
+        "date": "2026-12-09",
+        "run_id": "2026-12-10_100614",
+        "bucket": "buyable",
+        "score": 0.8716,
+        "gates": "CANsLIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0315
+      },
+      {
+        "date": "2026-12-08",
+        "run_id": "2026-12-09_061802",
+        "bucket": "buyable",
+        "score": 0.8502,
+        "gates": "CANsLIm",
+        "ad": "A",
+        "pivot": 183.32,
+        "dist": 0.0393
+      },
+      {
+        "date": "2026-12-07",
+        "run_id": "2026-12-08_072213",
+        "bucket": "watchlist",
+        "score": 0.8241,
+        "gates": "CANsLIm",
+        "ad": "A",
+        "pivot": 150.02,
+        "dist": -0.1821
+      },
+      {
+        "date": "2026-12-04",
+        "run_id": "2026-12-07_025755",
+        "bucket": "watchlist",
+        "score": 0.7878,
+        "gates": "CANsLIm",
+        "ad": "A",
+        "pivot": 150.02,
+        "dist": -0.1798
+      },
+      {
+        "date": "2026-12-03",
+        "run_id": "2026-12-04_105325",
+        "bucket": "watchlist",
+        "score": 0.8617,
+        "gates": "CANsLIM",
+        "ad": "A",
+        "pivot": 158.91,
+        "dist": -0.1177
+      },
+      {
+        "date": "2026-11-19",
+        "run_id": "2026-11-20_024639",
+        "bucket": "basing",
+        "score": 0.7965,
+        "gates": "CANslIm",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-18",
+        "run_id": "2026-11-19_025412",
+        "bucket": "full_match",
+        "score": 0.8574,
+        "gates": "CANSLIm",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-17",
+        "run_id": "2026-11-18_031536",
+        "bucket": "full_match",
+        "score": 0.9318,
+        "gates": "CANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-16",
+        "run_id": "2026-11-17_041615",
+        "bucket": "basing",
+        "score": 0.9368,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-13",
+        "run_id": "2026-11-16_013024",
+        "bucket": "basing",
+        "score": 0.9413,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-11",
+        "run_id": "2026-11-13_021814",
+        "bucket": "basing",
+        "score": 0.9406,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-10",
+        "run_id": "2026-11-11_013739",
+        "bucket": "basing",
+        "score": 0.9454,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-09",
+        "run_id": "2026-11-10_035438",
+        "bucket": "basing",
+        "score": 0.946,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-06",
+        "run_id": "2026-11-09_011957",
+        "bucket": "basing",
+        "score": 0.9421,
+        "gates": "CANSlIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-05",
+        "run_id": "2026-11-07_012906",
+        "bucket": "basing",
+        "score": 0.9438,
+        "gates": "CANSlIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-04",
+        "run_id": "2026-11-06_015703",
+        "bucket": "buyable",
+        "score": 0.9279,
+        "gates": "CANSlIM",
+        "ad": "B",
+        "pivot": 166.07,
+        "dist": 0.0021
+      },
+      {
+        "date": "2026-11-03",
+        "run_id": "2026-11-05_015528",
+        "bucket": "basing",
+        "score": 0.9055,
+        "gates": "CANSlIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-02",
+        "run_id": "2026-11-04_014641",
+        "bucket": "basing",
+        "score": 0.912,
+        "gates": "CANSlIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-30",
+        "run_id": "2026-11-02_010918",
+        "bucket": "buyable",
+        "score": 0.8956,
+        "gates": "CANslIM",
+        "ad": "B",
+        "pivot": 160.09,
+        "dist": 0.0098
+      }
+    ],
+    "CBOE": [
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "buyable",
+        "score": 0.9114,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": 374.57,
+        "dist": 0.0032
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "buyable",
+        "score": 0.8263,
+        "gates": "cANSLIm",
+        "ad": "A",
+        "pivot": 374.57,
+        "dist": 0.0039
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "buyable",
+        "score": 0.8232,
+        "gates": "cANSLIm",
+        "ad": "A",
+        "pivot": 374.57,
+        "dist": 0.0069
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "buyable",
+        "score": 0.8382,
+        "gates": "cANSLIm",
+        "ad": "A",
+        "pivot": 374.57,
+        "dist": 0.0104
+      },
+      {
+        "date": "2026-12-15",
+        "run_id": "2026-12-17_020034",
+        "bucket": "buyable",
+        "score": 0.8311,
+        "gates": "cANSLIm",
+        "ad": "A",
+        "pivot": 374.57,
+        "dist": 0.0022
+      },
+      {
+        "date": "2026-11-16",
+        "run_id": "2026-11-17_041615",
+        "bucket": "basing",
+        "score": 0.8979,
+        "gates": "cANsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-11",
+        "run_id": "2026-11-13_021814",
+        "bucket": "basing",
+        "score": 0.9552,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-10",
+        "run_id": "2026-11-11_013739",
+        "bucket": "basing",
+        "score": 0.9494,
+        "gates": "cANsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-06",
+        "run_id": "2026-11-09_011957",
+        "bucket": "basing",
+        "score": 0.934,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-05",
+        "run_id": "2026-11-07_012906",
+        "bucket": "buyable",
+        "score": 0.9379,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": 356.08,
+        "dist": 0.0085
+      },
+      {
+        "date": "2026-11-04",
+        "run_id": "2026-11-06_015703",
+        "bucket": "buyable",
+        "score": 0.9144,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": 351.68,
+        "dist": 0.0184
+      },
+      {
+        "date": "2026-11-03",
+        "run_id": "2026-11-05_015528",
+        "bucket": "basing",
+        "score": 0.9131,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-02",
+        "run_id": "2026-11-04_014641",
+        "bucket": "basing",
+        "score": 0.9252,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-30",
+        "run_id": "2026-11-02_010918",
+        "bucket": "buyable",
+        "score": 0.8941,
+        "gates": "cANsLIM",
+        "ad": "A",
+        "pivot": 342.96,
+        "dist": 0.0217
+      },
+      {
+        "date": "2026-10-23",
+        "run_id": "2026-10-27_010127",
+        "bucket": "basing",
+        "score": 0.9021,
+        "gates": "cANsLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-10-21",
+        "run_id": "2026-10-23_001648",
+        "bucket": "buyable",
+        "score": 0.8705,
+        "gates": "cANSlIM",
+        "ad": "B",
+        "pivot": 320.1,
+        "dist": 0.004
+      },
+      {
+        "date": "2026-10-20",
+        "run_id": "2026-10-22_002047",
+        "bucket": "buyable",
+        "score": 0.861,
+        "gates": "cANSlIM",
+        "ad": "B",
+        "pivot": 317.84,
+        "dist": 0.0089
+      },
+      {
+        "date": "2026-10-16",
+        "run_id": "2026-10-20_005044",
+        "bucket": "buyable",
+        "score": 0.8603,
+        "gates": "cANslIM",
+        "ad": "B",
+        "pivot": 317.84,
+        "dist": 0.009
+      },
+      {
+        "date": "2026-05-23",
+        "run_id": "2026-05-23_010249",
+        "bucket": "buyable",
+        "score": 0.93,
+        "gates": "cANSlIM",
+        "ad": "A",
+        "pivot": 371.28,
+        "dist": 0.038
+      },
+      {
+        "date": "2026-05-21",
+        "run_id": "2026-05-21_000903",
+        "bucket": "basing",
+        "score": 0.94,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-05-19",
+        "run_id": "2026-05-19_223556",
+        "bucket": "basing",
+        "score": 0.95,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-05-15",
+        "run_id": "2026-05-15_224319",
+        "bucket": "basing",
+        "score": 0.95,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-05-14",
+        "run_id": "2026-05-14_225336",
+        "bucket": "basing",
+        "score": 0.94,
+        "gates": "cANSLIM",
+        "ad": "B",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-05-13",
+        "run_id": "2026-05-13_003852",
+        "bucket": "watchlist",
+        "score": 0.96,
+        "gates": "cANSLIM",
+        "ad": "B",
+        "pivot": 279.43,
+        "dist": -0.273
+      },
+      {
+        "date": "2026-05-12",
+        "run_id": "2026-05-12_000058",
+        "bucket": "watchlist",
+        "score": 0.95,
+        "gates": "cANSlIM",
+        "ad": "B",
+        "pivot": 279.43,
+        "dist": -0.254
+      }
+    ],
+    "COR": [
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "buyable",
+        "score": 0.9001,
+        "gates": "cANslIM",
+        "ad": "B",
+        "pivot": 365.61,
+        "dist": 0.0064
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "watchlist",
+        "score": 0.8228,
+        "gates": "cANSlIm",
+        "ad": "B",
+        "pivot": 338.81,
+        "dist": -0.0652
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "buyable",
+        "score": 0.8129,
+        "gates": "cANSlIm",
+        "ad": "B",
+        "pivot": 365.61,
+        "dist": 0.0168
+      }
+    ],
+    "CRVL": [
+      {
+        "date": "2026-12-24",
+        "run_id": "2026-12-27_010823",
+        "bucket": "watchlist",
+        "score": 0.883,
+        "gates": "cANSlIM",
+        "ad": "C",
+        "pivot": 95.15,
+        "dist": 0.1125
+      },
+      {
+        "date": "2026-12-23",
+        "run_id": "2026-12-25_020056",
+        "bucket": "watchlist",
+        "score": 0.7969,
+        "gates": "cANSlIm",
+        "ad": "C",
+        "pivot": 95.15,
+        "dist": 0.1104
+      },
+      {
+        "date": "2026-12-22",
+        "run_id": "2026-12-24_020622",
+        "bucket": "watchlist",
+        "score": 0.8147,
+        "gates": "cANSLIm",
+        "ad": "C",
+        "pivot": 95.15,
+        "dist": 0.1025
+      },
+      {
+        "date": "2026-12-21",
+        "run_id": "2026-12-23_015427",
+        "bucket": "watchlist",
+        "score": 0.7949,
+        "gates": "cANSlIm",
+        "ad": "C",
+        "pivot": 95.15,
+        "dist": 0.1157
+      },
+      {
+        "date": "2026-12-18",
+        "run_id": "2026-12-21_005209",
+        "bucket": "watchlist",
+        "score": 0.8012,
+        "gates": "cANSlIm",
+        "ad": "B",
+        "pivot": 95.15,
+        "dist": 0.1018
+      },
+      {
+        "date": "2026-12-11",
+        "run_id": "2026-12-14_094707",
+        "bucket": "watchlist",
+        "score": 0.7726,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 95.15,
+        "dist": 0.0602
+      },
+      {
+        "date": "2026-12-04",
+        "run_id": "2026-12-07_025755",
+        "bucket": "buyable",
+        "score": 0.7974,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 95.15,
+        "dist": 0.0257
+      },
+      {
+        "date": "2026-12-03",
+        "run_id": "2026-12-04_105325",
+        "bucket": "buyable",
+        "score": 0.9502,
+        "gates": "cANsLIM",
+        "ad": "A",
+        "pivot": 94.89,
+        "dist": 0.0149
+      },
+      {
+        "date": "2026-12-02",
+        "run_id": "2026-12-02_170841",
+        "bucket": "buyable",
+        "score": 0.9386,
+        "gates": "cANsLIM",
+        "ad": "A",
+        "pivot": 94.89,
+        "dist": 0.0254
+      },
+      {
+        "date": "2026-11-27",
+        "run_id": "2026-11-30_030316",
+        "bucket": "basing",
+        "score": 0.844,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": null,
+        "dist": null
+      },
+      {
+        "date": "2026-11-25",
+        "run_id": "2026-11-27_035343",
+        "bucket": "buyable",
+        "score": 0.8862,
+        "gates": "cANSLIm",
+        "ad": "A",
+        "pivot": 92.98,
+        "dist": 0.0158
+      },
+      {
+        "date": "2026-11-24",
+        "run_id": "2026-11-25_044351",
+        "bucket": "buyable",
+        "score": 0.8722,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 90.81,
+        "dist": 0.0199
+      },
+      {
+        "date": "2026-11-23",
+        "run_id": "2026-11-24_054157",
+        "bucket": "watchlist",
+        "score": 0.8369,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 90.81,
+        "dist": 0.0504
+      },
+      {
+        "date": "2026-11-20",
+        "run_id": "2026-11-23_020610",
+        "bucket": "buyable",
+        "score": 0.8427,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 90.81,
+        "dist": 0.0279
+      },
+      {
+        "date": "2026-11-19",
+        "run_id": "2026-11-20_024639",
+        "bucket": "buyable",
+        "score": 0.792,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 90.81,
+        "dist": 0.038
+      },
+      {
+        "date": "2026-11-18",
+        "run_id": "2026-11-19_025412",
+        "bucket": "buyable",
+        "score": 0.8028,
+        "gates": "cANsLIm",
+        "ad": "A",
+        "pivot": 90.81,
+        "dist": 0.0214
+      },
+      {
+        "date": "2026-11-16",
+        "run_id": "2026-11-17_041615",
+        "bucket": "buyable",
+        "score": 0.95,
+        "gates": "cANSLIM",
+        "ad": "A",
+        "pivot": 89.86,
+        "dist": 0.028
+      },
+      {
+        "date": "2026-10-08",
+        "run_id": "2026-10-10_012537",
+        "bucket": "buyable",
+        "score": 0.8712,
+        "gates": "cANslIM",
+        "ad": "A",
+        "pivot": 73.1,
+        "dist": -0.0445
       }
     ],
     "PLMR": [
@@ -6955,168 +8114,6 @@
         "ad": "A",
         "pivot": 145.25,
         "dist": -0.0957
-      }
-    ],
-    "YOU": [
-      {
-        "date": "2026-12-23",
-        "run_id": "2026-12-25_020056",
-        "bucket": "full_match",
-        "score": 0.7773,
-        "gates": "CAnSLIm",
-        "ad": "A",
-        "pivot": 58.81,
-        "dist": 0.0996
-      },
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "full_match",
-        "score": 0.814,
-        "gates": "CANSLIm",
-        "ad": "A",
-        "pivot": 58.81,
-        "dist": 0.043
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "full_match",
-        "score": 0.8212,
-        "gates": "CANSLIm",
-        "ad": "A",
-        "pivot": 58.81,
-        "dist": 0.0284
-      },
-      {
-        "date": "2026-12-18",
-        "run_id": "2026-12-21_005209",
-        "bucket": "full_match",
-        "score": 0.7925,
-        "gates": "CANSLIm",
-        "ad": "A",
-        "pivot": 58.81,
-        "dist": 0.067
-      },
-      {
-        "date": "2026-12-04",
-        "run_id": "2026-12-07_025755",
-        "bucket": "basing",
-        "score": 0.7721,
-        "gates": "CANsLIm",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-17",
-        "run_id": "2026-11-18_031536",
-        "bucket": "full_match",
-        "score": 0.8854,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-16",
-        "run_id": "2026-11-17_041615",
-        "bucket": "full_match",
-        "score": 0.8983,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-13",
-        "run_id": "2026-11-16_013024",
-        "bucket": "full_match",
-        "score": 0.9071,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-11",
-        "run_id": "2026-11-13_021814",
-        "bucket": "full_match",
-        "score": 0.8827,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-10",
-        "run_id": "2026-11-11_013739",
-        "bucket": "full_match",
-        "score": 0.8823,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-09",
-        "run_id": "2026-11-10_035438",
-        "bucket": "full_match",
-        "score": 0.8827,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-06",
-        "run_id": "2026-11-09_011957",
-        "bucket": "full_match",
-        "score": 0.8951,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-05",
-        "run_id": "2026-11-07_012906",
-        "bucket": "full_match",
-        "score": 0.901,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-06-11",
-        "run_id": "2026-06-11_165916",
-        "bucket": "full_match",
-        "score": 0.81,
-        "gates": "CAnSLIM",
-        "ad": "C",
-        "pivot": 62.83,
-        "dist": 0.173
-      },
-      {
-        "date": "2026-06-06",
-        "run_id": "2026-06-06_061922",
-        "bucket": "full_match",
-        "score": 0.83,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": 62.83,
-        "dist": 0.132
-      },
-      {
-        "date": "2026-05-27",
-        "run_id": "2026-05-27_232939",
-        "bucket": "full_match",
-        "score": 0.85,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": 62.83,
-        "dist": 0.1
       }
     ],
     "PD": [
@@ -7660,318 +8657,6 @@
         "bucket": "basing",
         "score": 0.93,
         "gates": "CANsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      }
-    ],
-    "CMBT": [
-      {
-        "date": "2026-12-22",
-        "run_id": "2026-12-24_020622",
-        "bucket": "buyable",
-        "score": 0.7916,
-        "gates": "CANsLIm",
-        "ad": "D",
-        "pivot": 20.54,
-        "dist": 0.0066
-      },
-      {
-        "date": "2026-12-21",
-        "run_id": "2026-12-23_015427",
-        "bucket": "buyable",
-        "score": 0.8149,
-        "gates": "CANsLIm",
-        "ad": "D",
-        "pivot": 20.38,
-        "dist": 0.0155
-      },
-      {
-        "date": "2026-10-23",
-        "run_id": "2026-10-27_010127",
-        "bucket": "full_match",
-        "score": 0.8804,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-22",
-        "run_id": "2026-10-24_000955",
-        "bucket": "full_match",
-        "score": 0.8712,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-21",
-        "run_id": "2026-10-23_001648",
-        "bucket": "full_match",
-        "score": 0.8785,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-20",
-        "run_id": "2026-10-22_002047",
-        "bucket": "full_match",
-        "score": 0.8533,
-        "gates": "CAnSLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-19",
-        "run_id": "2026-10-21_001606",
-        "bucket": "full_match",
-        "score": 0.8597,
-        "gates": "CAnSLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-16",
-        "run_id": "2026-10-20_005044",
-        "bucket": "full_match",
-        "score": 0.8555,
-        "gates": "CAnSLIM",
-        "ad": "D",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-15",
-        "run_id": "2026-10-17_000510",
-        "bucket": "full_match",
-        "score": 0.8664,
-        "gates": "CANSLIM",
-        "ad": "C",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-13",
-        "run_id": "2026-10-15_001246",
-        "bucket": "buyable",
-        "score": 0.9393,
-        "gates": "CANsLIM",
-        "ad": "A",
-        "pivot": 21.29,
-        "dist": 0.0235
-      },
-      {
-        "date": "2026-10-12",
-        "run_id": "2026-10-14_004549",
-        "bucket": "full_match",
-        "score": 0.9538,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 21.29,
-        "dist": 0.0174
-      },
-      {
-        "date": "2026-10-09",
-        "run_id": "2026-10-12_005227",
-        "bucket": "buyable",
-        "score": 0.9076,
-        "gates": "CANsLIM",
-        "ad": "A",
-        "pivot": 20.99,
-        "dist": 0.0183
-      },
-      {
-        "date": "2026-09-22",
-        "run_id": "2026-09-24_000820",
-        "bucket": "full_match",
-        "score": 0.9244,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 20.92,
-        "dist": 0.0602
-      },
-      {
-        "date": "2026-09-18",
-        "run_id": "2026-09-22_002549",
-        "bucket": "full_match",
-        "score": 0.9457,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-09-17",
-        "run_id": "2026-09-17_234923",
-        "bucket": "full_match",
-        "score": 0.9521,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-09-16",
-        "run_id": "2026-09-16_235933",
-        "bucket": "full_match",
-        "score": 0.9494,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 19.66,
-        "dist": 0.0051
-      },
-      {
-        "date": "2026-09-15",
-        "run_id": "2026-09-15_235126",
-        "bucket": "full_match",
-        "score": 0.9495,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 19.66,
-        "dist": 0.0051
-      },
-      {
-        "date": "2026-09-11",
-        "run_id": "2026-09-15_000630",
-        "bucket": "full_match",
-        "score": 0.9479,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 20.01,
-        "dist": 0.0262
-      },
-      {
-        "date": "2026-09-10",
-        "run_id": "2026-09-10_233457",
-        "bucket": "full_match",
-        "score": 0.9489,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 20.01,
-        "dist": 0.0312
-      },
-      {
-        "date": "2026-09-09",
-        "run_id": "2026-09-09_234200",
-        "bucket": "full_match",
-        "score": 0.9398,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 20.01,
-        "dist": 0.0327
-      },
-      {
-        "date": "2026-09-08",
-        "run_id": "2026-09-08_234644",
-        "bucket": "full_match",
-        "score": 0.9448,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-09-04",
-        "run_id": "2026-09-07_235255",
-        "bucket": "full_match",
-        "score": 0.9494,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-09-03",
-        "run_id": "2026-09-03_234313",
-        "bucket": "full_match",
-        "score": 0.9418,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 19.14,
-        "dist": 0.023
-      },
-      {
-        "date": "2026-09-02",
-        "run_id": "2026-09-02_234256",
-        "bucket": "full_match",
-        "score": 0.9483,
-        "gates": "CANSLIM",
-        "ad": "B",
-        "pivot": 18.95,
-        "dist": 0.0106
-      },
-      {
-        "date": "2026-09-01",
-        "run_id": "2026-09-01_234154",
-        "bucket": "full_match",
-        "score": 0.945,
-        "gates": "CANSLIM",
-        "ad": "B",
-        "pivot": 18.95,
-        "dist": 0.0359
-      },
-      {
-        "date": "2026-08-31",
-        "run_id": "2026-09-01_005533",
-        "bucket": "full_match",
-        "score": 0.9394,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": 18.95,
-        "dist": 0.0354
-      },
-      {
-        "date": "2026-08-28",
-        "run_id": "2026-08-31_000356",
-        "bucket": "buyable",
-        "score": 0.9062,
-        "gates": "CANsLIM",
-        "ad": "A",
-        "pivot": 18.95,
-        "dist": 0.0317
-      },
-      {
-        "date": "2026-08-27",
-        "run_id": "2026-08-28_055344",
-        "bucket": "buyable",
-        "score": 0.8975,
-        "gates": "CANsLIM",
-        "ad": "B",
-        "pivot": 18.62,
-        "dist": 0.0183
-      },
-      {
-        "date": "2026-05-23",
-        "run_id": "2026-05-23_010249",
-        "bucket": "full_match",
-        "score": 0.91,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-05-21",
-        "run_id": "2026-05-21_000903",
-        "bucket": "full_match",
-        "score": 0.93,
-        "gates": "CANSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-05-19",
-        "run_id": "2026-05-19_223556",
-        "bucket": "full_match",
-        "score": 0.93,
-        "gates": "CANSLIM",
         "ad": "A",
         "pivot": null,
         "dist": null
@@ -16417,428 +17102,6 @@
         "dist": -0.124
       }
     ],
-    "HAE": [
-      {
-        "date": "2026-11-17",
-        "run_id": "2026-11-18_031536",
-        "bucket": "watchlist",
-        "score": 0.9264,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": 132.1,
-        "dist": 0.0846
-      },
-      {
-        "date": "2026-11-16",
-        "run_id": "2026-11-17_041615",
-        "bucket": "watchlist",
-        "score": 0.9359,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": 132.1,
-        "dist": 0.0815
-      },
-      {
-        "date": "2026-11-13",
-        "run_id": "2026-11-16_013024",
-        "bucket": "watchlist",
-        "score": 0.9518,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 132.1,
-        "dist": 0.0693
-      },
-      {
-        "date": "2026-11-11",
-        "run_id": "2026-11-13_021814",
-        "bucket": "buyable",
-        "score": 0.957,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 120.64,
-        "dist": 0.0008
-      },
-      {
-        "date": "2026-11-10",
-        "run_id": "2026-11-11_013739",
-        "bucket": "basing",
-        "score": 0.9665,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-11-09",
-        "run_id": "2026-11-10_035438",
-        "bucket": "buyable",
-        "score": 0.9428,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 120.03,
-        "dist": 0.0152
-      },
-      {
-        "date": "2026-11-06",
-        "run_id": "2026-11-09_011957",
-        "bucket": "buyable",
-        "score": 0.9478,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": 120.03,
-        "dist": 0.0008
-      },
-      {
-        "date": "2026-11-05",
-        "run_id": "2026-11-07_012906",
-        "bucket": "basing",
-        "score": 0.9862,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-28",
-        "run_id": "2026-10-30_012817",
-        "bucket": "buyable",
-        "score": 0.9405,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 118.61,
-        "dist": 0.0024
-      },
-      {
-        "date": "2026-10-26",
-        "run_id": "2026-10-28_005121",
-        "bucket": "buyable",
-        "score": 0.9454,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 119.29,
-        "dist": 0.0008
-      },
-      {
-        "date": "2026-10-23",
-        "run_id": "2026-10-27_010127",
-        "bucket": "buyable",
-        "score": 0.9442,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 118.79,
-        "dist": 0.0024
-      },
-      {
-        "date": "2026-10-22",
-        "run_id": "2026-10-24_000955",
-        "bucket": "basing",
-        "score": 0.8744,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-21",
-        "run_id": "2026-10-23_001648",
-        "bucket": "buyable",
-        "score": 0.9705,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 118.79,
-        "dist": 0.0141
-      },
-      {
-        "date": "2026-10-20",
-        "run_id": "2026-10-22_002047",
-        "bucket": "buyable",
-        "score": 0.9771,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 118.79,
-        "dist": 0.0049
-      },
-      {
-        "date": "2026-10-19",
-        "run_id": "2026-10-21_001606",
-        "bucket": "buyable",
-        "score": 0.9807,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 118.83,
-        "dist": 0.0008
-      },
-      {
-        "date": "2026-10-16",
-        "run_id": "2026-10-20_005044",
-        "bucket": "basing",
-        "score": 0.9799,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-15",
-        "run_id": "2026-10-17_000510",
-        "bucket": "basing",
-        "score": 0.9922,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-13",
-        "run_id": "2026-10-15_001246",
-        "bucket": "basing",
-        "score": 0.9931,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-12",
-        "run_id": "2026-10-14_004549",
-        "bucket": "basing",
-        "score": 0.9945,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-09",
-        "run_id": "2026-10-12_005227",
-        "bucket": "basing",
-        "score": 0.9679,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-08",
-        "run_id": "2026-10-10_012537",
-        "bucket": "basing",
-        "score": 0.8866,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-10-05",
-        "run_id": "2026-10-06_020010",
-        "bucket": "buyable",
-        "score": 0.9332,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 105.4,
-        "dist": 0.0068
-      },
-      {
-        "date": "2026-09-09",
-        "run_id": "2026-09-09_234200",
-        "bucket": "watchlist",
-        "score": 0.9201,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 109.67,
-        "dist": 0.0594
-      },
-      {
-        "date": "2026-09-08",
-        "run_id": "2026-09-08_234644",
-        "bucket": "watchlist",
-        "score": 0.9158,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": 109.67,
-        "dist": 0.0623
-      },
-      {
-        "date": "2026-09-01",
-        "run_id": "2026-09-01_234154",
-        "bucket": "basing",
-        "score": 0.9186,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-31",
-        "run_id": "2026-09-01_005533",
-        "bucket": "basing",
-        "score": 0.9564,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-28",
-        "run_id": "2026-08-31_000356",
-        "bucket": "basing",
-        "score": 0.962,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-27",
-        "run_id": "2026-08-28_055344",
-        "bucket": "basing",
-        "score": 0.9657,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-26",
-        "run_id": "2026-08-27_022700",
-        "bucket": "basing",
-        "score": 0.9755,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-25",
-        "run_id": "2026-08-25_221740",
-        "bucket": "basing",
-        "score": 0.9825,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-24",
-        "run_id": "2026-08-24_221705",
-        "bucket": "basing",
-        "score": 0.9837,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-21",
-        "run_id": "2026-08-23_221310",
-        "bucket": "basing",
-        "score": 0.9852,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-20",
-        "run_id": "2026-08-20_221810",
-        "bucket": "basing",
-        "score": 0.9889,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-19",
-        "run_id": "2026-08-19_221544",
-        "bucket": "basing",
-        "score": 0.9889,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-18",
-        "run_id": "2026-08-18_221359",
-        "bucket": "basing",
-        "score": 0.9889,
-        "gates": "caNSLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-14",
-        "run_id": "2026-08-16_221224",
-        "bucket": "buyable",
-        "score": 0.947,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": 92.35,
-        "dist": 0.0168
-      },
-      {
-        "date": "2026-08-13",
-        "run_id": "2026-08-13_223233",
-        "bucket": "basing",
-        "score": 0.9465,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-12",
-        "run_id": "2026-08-12_223129",
-        "bucket": "basing",
-        "score": 0.9263,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-11",
-        "run_id": "2026-08-11_223328",
-        "bucket": "basing",
-        "score": 0.9315,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-10",
-        "run_id": "2026-08-10_222824",
-        "bucket": "basing",
-        "score": 0.9308,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-07",
-        "run_id": "2026-08-09_222110",
-        "bucket": "basing",
-        "score": 0.9706,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      },
-      {
-        "date": "2026-08-06",
-        "run_id": "2026-08-07_012824",
-        "bucket": "basing",
-        "score": 0.9226,
-        "gates": "caNsLIM",
-        "ad": "A",
-        "pivot": null,
-        "dist": null
-      }
-    ],
     "UVE": [
       {
         "date": "2026-11-16",
@@ -17681,18 +17944,6 @@
         "ad": "A",
         "pivot": 69.97,
         "dist": 0.019
-      }
-    ],
-    "RVTY": [
-      {
-        "date": "2026-11-11",
-        "run_id": "2026-11-13_021814",
-        "bucket": "buyable",
-        "score": 0.9144,
-        "gates": "CaNsLIM",
-        "ad": "A",
-        "pivot": 158.35,
-        "dist": 0.0006
       }
     ],
     "CAKE": [
