@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-24",
     "2026-12-23",
@@ -10014,6 +10015,57 @@
         }
       ],
       "full_matches_total": 5
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "run_id": "2026-12-31_020417",
+      "source_url": "../runs/2026-12-31_020417/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.913,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "YOU",
+          "score": 0.8644,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.8377,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "AVAH",
+          "score": 0.7939,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 5,
+          "ticker": "VSTS",
+          "score": 0.7322,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 6,
+          "ticker": "KNSA",
+          "score": 0.6819,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ],
+      "full_matches_total": 6
     }
   },
   "companies": {
@@ -12102,6 +12154,20 @@
       "industry": "Medical Distribution",
       "sector": "Healthcare",
       "blurb": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally."
+    },
+    "DRI": {
+      "ticker": "DRI",
+      "name": "Darden Restaurants, Inc.",
+      "industry": "Restaurants",
+      "sector": "Consumer Cyclical",
+      "blurb": "Darden Restaurants, Inc., together with its subsidiaries, owns and operates full-service restaurants in the United States and Canada. The company operates under Olive Garden, LongHorn Steakhouse, Cheddar's Scratch Kitchen, Chuy's, Yard House, Ruth's Chris Steak House, The Capital Grille, Seasons 52, Eddie V's Prime\u2026"
+    },
+    "KNSA": {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International, plc",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "sector": "Healthcare",
+      "blurb": "Kiniksa Pharmaceuticals International, plc, a biopharmaceutical company, develops and commercializes medical therapies in the United States, the United Kingdom, and internationally."
     }
   }
 }
