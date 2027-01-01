@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-24",
@@ -10066,6 +10067,64 @@
         }
       ],
       "full_matches_total": 6
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "run_id": "2027-01-01_022105",
+      "source_url": "../runs/2027-01-01_022105/",
+      "regime": "CAUTION",
+      "full_matches": [
+        {
+          "rank": 1,
+          "ticker": "ATEN",
+          "score": 0.9134,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 2,
+          "ticker": "CMBT",
+          "score": 0.8659,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 3,
+          "ticker": "GDYN",
+          "score": 0.8435,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 4,
+          "ticker": "YOU",
+          "score": 0.8317,
+          "gates": "CANSLIm",
+          "ad": "A"
+        },
+        {
+          "rank": 5,
+          "ticker": "IDT",
+          "score": 0.831,
+          "gates": "CANSLIm",
+          "ad": "B"
+        },
+        {
+          "rank": 6,
+          "ticker": "AVAH",
+          "score": 0.8161,
+          "gates": "CANSLIm",
+          "ad": "C"
+        },
+        {
+          "rank": 7,
+          "ticker": "VSTS",
+          "score": 0.7196,
+          "gates": "CANSLIm",
+          "ad": "A"
+        }
+      ],
+      "full_matches_total": 7
     }
   },
   "companies": {
@@ -12168,6 +12227,13 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "sector": "Healthcare",
       "blurb": "Kiniksa Pharmaceuticals International, plc, a biopharmaceutical company, develops and commercializes medical therapies in the United States, the United Kingdom, and internationally."
+    },
+    "VCEL": {
+      "ticker": "VCEL",
+      "name": "Vericel Corporation",
+      "industry": "Biotechnology",
+      "sector": "Healthcare",
+      "blurb": "Vericel Corporation, a commercial-stage biopharmaceutical company, engages in the research, development, manufacture, and distribution of cellular therapies and specialty biologic products for sports medicine and severe burn care markets in North America."
     }
   }
 }
